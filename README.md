@@ -38,6 +38,7 @@ On four perturbation families held out from training:
 | `outputs/tables/`, `outputs/figures/` | Tables and exploratory figures as produced by the notebook. |
 | `outputs/models/` | Model cards and tokenizer. Checkpoints are not included. |
 | `outputs/final_report/` | Artifact manifest, reproducibility audit and research summary. |
+| `REFERENCES.md` | The 28 references of the paper with links to their official records. |
 | `outputs/requirements.txt` | Python packages used for the reported runs. |
 
 ## Reproducing the numbers and figures of the paper

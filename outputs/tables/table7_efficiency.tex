@@ -1,0 +1,14 @@
+\begin{table}
+\caption{Efficiency profile on Tesla T4. Training time is per (seed, fold) run; latency excludes warm-up and is GPU-synchronised.}
+\label{tab:table7_efficiency}
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+variant & train\_seconds\_mean & train\_seconds\_sd & peak\_gpu\_gib & infer\_ms\_per\_example & examples\_per\_sec & best\_epoch & n\_runs & parameters\_M & checkpoint\_MB \\
+\midrule
+V0 Base (single head) & 49.390 & 24.660 & 6.800 & 4.410 & 228.240 & 4.200 & 15 & 184.600 & 704.300 \\
+V2 + Directional CF & 83.600 & 27.380 & 9.790 & 4.450 & 226.180 & 6.670 & 15 & 184.600 & 704.300 \\
+V1 Multi-head (human only) & 54.890 & 19.480 & 6.790 & 4.540 & 221.560 & 5.800 & 15 & 184.600 & 704.300 \\
+V3 TriGuard (full) & 90.510 & 25.210 & 9.770 & 4.560 & 220.160 & 7.070 & 15 & 184.600 & 704.300 \\
+\bottomrule
+\end{tabular}
+\end{table}

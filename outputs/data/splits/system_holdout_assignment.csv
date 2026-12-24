@@ -1,0 +1,361 @@
+example_id,system,holdout_system
+pri_0000,GPT-3-few-shot,GPT-3-few-shot
+pri_0001,GPT-3-zero-shot,GPT-3-zero-shot
+pri_0002,Human 1 Writing,Human 1 Writing
+pri_0003,Human 2 Writing,Human 2 Writing
+pri_0004,Muss,Muss
+pri_0005,T5-3B,T5-3B
+pri_0006,GPT-3-few-shot,GPT-3-few-shot
+pri_0007,GPT-3-zero-shot,GPT-3-zero-shot
+pri_0008,Human 1 Writing,Human 1 Writing
+pri_0009,Human 2 Writing,Human 2 Writing
+pri_0010,Muss,Muss
+pri_0011,T5-3B,T5-3B
+pri_0012,GPT-3-few-shot,GPT-3-few-shot
+pri_0013,GPT-3-zero-shot,GPT-3-zero-shot
+pri_0014,Human 1 Writing,Human 1 Writing
+pri_0015,Human 2 Writing,Human 2 Writing
+pri_0016,Muss,Muss
+pri_0017,T5-3B,T5-3B
+pri_0018,GPT-3-few-shot,GPT-3-few-shot
+pri_0019,GPT-3-zero-shot,GPT-3-zero-shot
+pri_0020,Human 1 Writing,Human 1 Writing
+pri_0021,Human 2 Writing,Human 2 Writing
+pri_0022,Muss,Muss
+pri_0023,T5-3B,T5-3B
+pri_0024,GPT-3-few-shot,GPT-3-few-shot
+pri_0025,GPT-3-zero-shot,GPT-3-zero-shot
+pri_0026,Human 1 Writing,Human 1 Writing
+pri_0027,Human 2 Writing,Human 2 Writing
+pri_0028,Muss,Muss
+pri_0029,T5-3B,T5-3B
+pri_0030,GPT-3-few-shot,GPT-3-few-shot
+pri_0031,GPT-3-zero-shot,GPT-3-zero-shot
+pri_0032,Human 1 Writing,Human 1 Writing
+pri_0033,Human 2 Writing,Human 2 Writing
+pri_0034,Muss,Muss
+pri_0035,T5-3B,T5-3B
+pri_0036,GPT-3-few-shot,GPT-3-few-shot
+pri_0037,GPT-3-zero-shot,GPT-3-zero-shot
+pri_0038,Human 1 Writing,Human 1 Writing
+pri_0039,Human 2 Writing,Human 2 Writing
+pri_0040,Muss,Muss
+pri_0041,T5-3B,T5-3B
+pri_0042,GPT-3-few-shot,GPT-3-few-shot
+pri_0043,GPT-3-zero-shot,GPT-3-zero-shot
+pri_0044,Human 1 Writing,Human 1 Writing
+pri_0045,Human 2 Writing,Human 2 Writing
+pri_0046,Muss,Muss
+pri_0047,T5-3B,T5-3B
+pri_0048,GPT-3-few-shot,GPT-3-few-shot
+pri_0049,GPT-3-zero-shot,GPT-3-zero-shot
+pri_0050,Human 1 Writing,Human 1 Writing
+pri_0051,Human 2 Writing,Human 2 Writing
+pri_0052,Muss,Muss
+pri_0053,T5-3B,T5-3B
+pri_0054,GPT-3-few-shot,GPT-3-few-shot
+pri_0055,GPT-3-zero-shot,GPT-3-zero-shot
+pri_0056,Human 1 Writing,Human 1 Writing
+pri_0057,Human 2 Writing,Human 2 Writing
+pri_0058,Muss,Muss
+pri_0059,T5-3B,T5-3B
+pri_0060,GPT-3-few-shot,GPT-3-few-shot
+pri_0061,GPT-3-zero-shot,GPT-3-zero-shot
+pri_0062,Human 1 Writing,Human 1 Writing
+pri_0063,Human 2 Writing,Human 2 Writing
+pri_0064,Muss,Muss
+pri_0065,T5-3B,T5-3B
+pri_0066,GPT-3-few-shot,GPT-3-few-shot
+pri_0067,GPT-3-zero-shot,GPT-3-zero-shot
+pri_0068,Human 1 Writing,Human 1 Writing
+pri_0069,Human 2 Writing,Human 2 Writing
+pri_0070,Muss,Muss
+pri_0071,T5-3B,T5-3B
+pri_0072,GPT-3-few-shot,GPT-3-few-shot
+pri_0073,GPT-3-zero-shot,GPT-3-zero-shot
+pri_0074,Human 1 Writing,Human 1 Writing
+pri_0075,Human 2 Writing,Human 2 Writing
+pri_0076,Muss,Muss
+pri_0077,T5-3B,T5-3B
+pri_0078,GPT-3-few-shot,GPT-3-few-shot
+pri_0079,GPT-3-zero-shot,GPT-3-zero-shot
+pri_0080,Human 1 Writing,Human 1 Writing
+pri_0081,Human 2 Writing,Human 2 Writing
+pri_0082,Muss,Muss
+pri_0083,T5-3B,T5-3B
+pri_0084,GPT-3-few-shot,GPT-3-few-shot
+pri_0085,GPT-3-zero-shot,GPT-3-zero-shot
+pri_0086,Human 1 Writing,Human 1 Writing
+pri_0087,Human 2 Writing,Human 2 Writing
+pri_0088,Muss,Muss
+pri_0089,T5-3B,T5-3B
+pri_0090,GPT-3-few-shot,GPT-3-few-shot
+pri_0091,GPT-3-zero-shot,GPT-3-zero-shot
+pri_0092,Human 1 Writing,Human 1 Writing
+pri_0093,Human 2 Writing,Human 2 Writing
+pri_0094,Muss,Muss
+pri_0095,T5-3B,T5-3B
+pri_0096,GPT-3-few-shot,GPT-3-few-shot
+pri_0097,GPT-3-zero-shot,GPT-3-zero-shot
+pri_0098,Human 1 Writing,Human 1 Writing
+pri_0099,Human 2 Writing,Human 2 Writing
+pri_0100,Muss,Muss
+pri_0101,T5-3B,T5-3B
+pri_0102,GPT-3-few-shot,GPT-3-few-shot
+pri_0103,GPT-3-zero-shot,GPT-3-zero-shot
+pri_0104,Human 1 Writing,Human 1 Writing
+pri_0105,Human 2 Writing,Human 2 Writing
+pri_0106,Muss,Muss
+pri_0107,T5-3B,T5-3B
+pri_0108,GPT-3-few-shot,GPT-3-few-shot
+pri_0109,GPT-3-zero-shot,GPT-3-zero-shot
+pri_0110,Human 1 Writing,Human 1 Writing
+pri_0111,Human 2 Writing,Human 2 Writing
+pri_0112,Muss,Muss
+pri_0113,T5-3B,T5-3B
+pri_0114,GPT-3-few-shot,GPT-3-few-shot
+pri_0115,GPT-3-zero-shot,GPT-3-zero-shot
+pri_0116,Human 1 Writing,Human 1 Writing
+pri_0117,Human 2 Writing,Human 2 Writing
+pri_0118,Muss,Muss
+pri_0119,T5-3B,T5-3B
+pri_0120,GPT-3-few-shot,GPT-3-few-shot
+pri_0121,GPT-3-zero-shot,GPT-3-zero-shot
+pri_0122,Human 1 Writing,Human 1 Writing
+pri_0123,Human 2 Writing,Human 2 Writing
+pri_0124,Muss,Muss
+pri_0125,T5-3B,T5-3B
+pri_0126,GPT-3-few-shot,GPT-3-few-shot
+pri_0127,GPT-3-zero-shot,GPT-3-zero-shot
+pri_0128,Human 1 Writing,Human 1 Writing
+pri_0129,Human 2 Writing,Human 2 Writing
+pri_0130,Muss,Muss
+pri_0131,T5-3B,T5-3B
+pri_0132,GPT-3-few-shot,GPT-3-few-shot
+pri_0133,GPT-3-zero-shot,GPT-3-zero-shot
+pri_0134,Human 1 Writing,Human 1 Writing
+pri_0135,Human 2 Writing,Human 2 Writing
+pri_0136,Muss,Muss
+pri_0137,T5-3B,T5-3B
+pri_0138,GPT-3-few-shot,GPT-3-few-shot
+pri_0139,GPT-3-zero-shot,GPT-3-zero-shot
+pri_0140,Human 1 Writing,Human 1 Writing
+pri_0141,Human 2 Writing,Human 2 Writing
+pri_0142,Muss,Muss
+pri_0143,T5-3B,T5-3B
+pri_0144,GPT-3-few-shot,GPT-3-few-shot
+pri_0145,GPT-3-zero-shot,GPT-3-zero-shot
+pri_0146,Human 1 Writing,Human 1 Writing
+pri_0147,Human 2 Writing,Human 2 Writing
+pri_0148,Muss,Muss
+pri_0149,T5-3B,T5-3B
+pri_0150,GPT-3-few-shot,GPT-3-few-shot
+pri_0151,GPT-3-zero-shot,GPT-3-zero-shot
+pri_0152,Human 1 Writing,Human 1 Writing
+pri_0153,Human 2 Writing,Human 2 Writing
+pri_0154,Muss,Muss
+pri_0155,T5-3B,T5-3B
+pri_0156,GPT-3-few-shot,GPT-3-few-shot
+pri_0157,GPT-3-zero-shot,GPT-3-zero-shot
+pri_0158,Human 1 Writing,Human 1 Writing
+pri_0159,Human 2 Writing,Human 2 Writing
+pri_0160,Muss,Muss
+pri_0161,T5-3B,T5-3B
+pri_0162,GPT-3-few-shot,GPT-3-few-shot
+pri_0163,GPT-3-zero-shot,GPT-3-zero-shot
+pri_0164,Human 1 Writing,Human 1 Writing
+pri_0165,Human 2 Writing,Human 2 Writing
+pri_0166,Muss,Muss
+pri_0167,T5-3B,T5-3B
+pri_0168,GPT-3-few-shot,GPT-3-few-shot
+pri_0169,GPT-3-zero-shot,GPT-3-zero-shot
+pri_0170,Human 1 Writing,Human 1 Writing
+pri_0171,Human 2 Writing,Human 2 Writing
+pri_0172,Muss,Muss
+pri_0173,T5-3B,T5-3B
+pri_0174,GPT-3-few-shot,GPT-3-few-shot
+pri_0175,GPT-3-zero-shot,GPT-3-zero-shot
+pri_0176,Human 1 Writing,Human 1 Writing
+pri_0177,Human 2 Writing,Human 2 Writing
+pri_0178,Muss,Muss
+pri_0179,T5-3B,T5-3B
+pri_0180,GPT-3-few-shot,GPT-3-few-shot
+pri_0181,GPT-3-zero-shot,GPT-3-zero-shot
+pri_0182,Human 1 Writing,Human 1 Writing
+pri_0183,Human 2 Writing,Human 2 Writing
+pri_0184,Muss,Muss
+pri_0185,T5-3B,T5-3B
+pri_0186,GPT-3-few-shot,GPT-3-few-shot
+pri_0187,GPT-3-zero-shot,GPT-3-zero-shot
+pri_0188,Human 1 Writing,Human 1 Writing
+pri_0189,Human 2 Writing,Human 2 Writing
+pri_0190,Muss,Muss
+pri_0191,T5-3B,T5-3B
+pri_0192,GPT-3-few-shot,GPT-3-few-shot
+pri_0193,GPT-3-zero-shot,GPT-3-zero-shot
+pri_0194,Human 1 Writing,Human 1 Writing
+pri_0195,Human 2 Writing,Human 2 Writing
+pri_0196,Muss,Muss
+pri_0197,T5-3B,T5-3B
+pri_0198,GPT-3-few-shot,GPT-3-few-shot
+pri_0199,GPT-3-zero-shot,GPT-3-zero-shot
+pri_0200,Human 1 Writing,Human 1 Writing
+pri_0201,Human 2 Writing,Human 2 Writing
+pri_0202,Muss,Muss
+pri_0203,T5-3B,T5-3B
+pri_0204,GPT-3-few-shot,GPT-3-few-shot
+pri_0205,GPT-3-zero-shot,GPT-3-zero-shot
+pri_0206,Human 1 Writing,Human 1 Writing
+pri_0207,Human 2 Writing,Human 2 Writing
+pri_0208,Muss,Muss
+pri_0209,T5-3B,T5-3B
+pri_0210,GPT-3-few-shot,GPT-3-few-shot
+pri_0211,GPT-3-zero-shot,GPT-3-zero-shot
+pri_0212,Human 1 Writing,Human 1 Writing
+pri_0213,Human 2 Writing,Human 2 Writing
+pri_0214,Muss,Muss
+pri_0215,T5-3B,T5-3B
+pri_0216,GPT-3-few-shot,GPT-3-few-shot
+pri_0217,GPT-3-zero-shot,GPT-3-zero-shot
+pri_0218,Human 1 Writing,Human 1 Writing
+pri_0219,Human 2 Writing,Human 2 Writing
+pri_0220,Muss,Muss
+pri_0221,T5-3B,T5-3B
+pri_0222,GPT-3-few-shot,GPT-3-few-shot
+pri_0223,GPT-3-zero-shot,GPT-3-zero-shot
+pri_0224,Human 1 Writing,Human 1 Writing
+pri_0225,Human 2 Writing,Human 2 Writing
+pri_0226,Muss,Muss
+pri_0227,T5-3B,T5-3B
+pri_0228,GPT-3-few-shot,GPT-3-few-shot
+pri_0229,GPT-3-zero-shot,GPT-3-zero-shot
+pri_0230,Human 1 Writing,Human 1 Writing
+pri_0231,Human 2 Writing,Human 2 Writing
+pri_0232,Muss,Muss
+pri_0233,T5-3B,T5-3B
+pri_0234,GPT-3-few-shot,GPT-3-few-shot
+pri_0235,GPT-3-zero-shot,GPT-3-zero-shot
+pri_0236,Human 1 Writing,Human 1 Writing
+pri_0237,Human 2 Writing,Human 2 Writing
+pri_0238,Muss,Muss
+pri_0239,T5-3B,T5-3B
+pri_0240,GPT-3-few-shot,GPT-3-few-shot
+pri_0241,GPT-3-zero-shot,GPT-3-zero-shot
+pri_0242,Human 1 Writing,Human 1 Writing
+pri_0243,Human 2 Writing,Human 2 Writing
+pri_0244,Muss,Muss
+pri_0245,T5-3B,T5-3B
+pri_0246,GPT-3-few-shot,GPT-3-few-shot
+pri_0247,GPT-3-zero-shot,GPT-3-zero-shot
+pri_0248,Human 1 Writing,Human 1 Writing
+pri_0249,Human 2 Writing,Human 2 Writing
+pri_0250,Muss,Muss
+pri_0251,T5-3B,T5-3B
+pri_0252,GPT-3-few-shot,GPT-3-few-shot
+pri_0253,GPT-3-zero-shot,GPT-3-zero-shot
+pri_0254,Human 1 Writing,Human 1 Writing
+pri_0255,Human 2 Writing,Human 2 Writing
+pri_0256,Muss,Muss
+pri_0257,T5-3B,T5-3B
+pri_0258,GPT-3-few-shot,GPT-3-few-shot
+pri_0259,GPT-3-zero-shot,GPT-3-zero-shot
+pri_0260,Human 1 Writing,Human 1 Writing
+pri_0261,Human 2 Writing,Human 2 Writing
+pri_0262,Muss,Muss
+pri_0263,T5-3B,T5-3B
+pri_0264,GPT-3-few-shot,GPT-3-few-shot
+pri_0265,GPT-3-zero-shot,GPT-3-zero-shot
+pri_0266,Human 1 Writing,Human 1 Writing
+pri_0267,Human 2 Writing,Human 2 Writing
+pri_0268,Muss,Muss
+pri_0269,T5-3B,T5-3B
+pri_0270,GPT-3-few-shot,GPT-3-few-shot
+pri_0271,GPT-3-zero-shot,GPT-3-zero-shot
+pri_0272,Human 1 Writing,Human 1 Writing
+pri_0273,Human 2 Writing,Human 2 Writing
+pri_0274,Muss,Muss
+pri_0275,T5-3B,T5-3B
+pri_0276,GPT-3-few-shot,GPT-3-few-shot
+pri_0277,GPT-3-zero-shot,GPT-3-zero-shot
+pri_0278,Human 1 Writing,Human 1 Writing
+pri_0279,Human 2 Writing,Human 2 Writing
+pri_0280,Muss,Muss
+pri_0281,T5-3B,T5-3B
+pri_0282,GPT-3-few-shot,GPT-3-few-shot
+pri_0283,GPT-3-zero-shot,GPT-3-zero-shot
+pri_0284,Human 1 Writing,Human 1 Writing
+pri_0285,Human 2 Writing,Human 2 Writing
+pri_0286,Muss,Muss
+pri_0287,T5-3B,T5-3B
+pri_0288,GPT-3-few-shot,GPT-3-few-shot
+pri_0289,GPT-3-zero-shot,GPT-3-zero-shot
+pri_0290,Human 1 Writing,Human 1 Writing
+pri_0291,Human 2 Writing,Human 2 Writing
+pri_0292,Muss,Muss
+pri_0293,T5-3B,T5-3B
+pri_0294,GPT-3-few-shot,GPT-3-few-shot
+pri_0295,GPT-3-zero-shot,GPT-3-zero-shot
+pri_0296,Human 1 Writing,Human 1 Writing
+pri_0297,Human 2 Writing,Human 2 Writing
+pri_0298,Muss,Muss
+pri_0299,T5-3B,T5-3B
+pri_0300,GPT-3-few-shot,GPT-3-few-shot
+pri_0301,GPT-3-zero-shot,GPT-3-zero-shot
+pri_0302,Human 1 Writing,Human 1 Writing
+pri_0303,Human 2 Writing,Human 2 Writing
+pri_0304,Muss,Muss
+pri_0305,T5-3B,T5-3B
+pri_0306,GPT-3-few-shot,GPT-3-few-shot
+pri_0307,GPT-3-zero-shot,GPT-3-zero-shot
+pri_0308,Human 1 Writing,Human 1 Writing
+pri_0309,Human 2 Writing,Human 2 Writing
+pri_0310,Muss,Muss
+pri_0311,T5-3B,T5-3B
+pri_0312,GPT-3-few-shot,GPT-3-few-shot
+pri_0313,GPT-3-zero-shot,GPT-3-zero-shot
+pri_0314,Human 1 Writing,Human 1 Writing
+pri_0315,Human 2 Writing,Human 2 Writing
+pri_0316,Muss,Muss
+pri_0317,T5-3B,T5-3B
+pri_0318,GPT-3-few-shot,GPT-3-few-shot
+pri_0319,GPT-3-zero-shot,GPT-3-zero-shot
+pri_0320,Human 1 Writing,Human 1 Writing
+pri_0321,Human 2 Writing,Human 2 Writing
+pri_0322,Muss,Muss
+pri_0323,T5-3B,T5-3B
+pri_0324,GPT-3-few-shot,GPT-3-few-shot
+pri_0325,GPT-3-zero-shot,GPT-3-zero-shot
+pri_0326,Human 1 Writing,Human 1 Writing
+pri_0327,Human 2 Writing,Human 2 Writing
+pri_0328,Muss,Muss
+pri_0329,T5-3B,T5-3B
+pri_0330,GPT-3-few-shot,GPT-3-few-shot
+pri_0331,GPT-3-zero-shot,GPT-3-zero-shot
+pri_0332,Human 1 Writing,Human 1 Writing
+pri_0333,Human 2 Writing,Human 2 Writing
+pri_0334,Muss,Muss
+pri_0335,T5-3B,T5-3B
+pri_0336,GPT-3-few-shot,GPT-3-few-shot
+pri_0337,GPT-3-zero-shot,GPT-3-zero-shot
+pri_0338,Human 1 Writing,Human 1 Writing
+pri_0339,Human 2 Writing,Human 2 Writing
+pri_0340,Muss,Muss
+pri_0341,T5-3B,T5-3B
+pri_0342,GPT-3-few-shot,GPT-3-few-shot
+pri_0343,GPT-3-zero-shot,GPT-3-zero-shot
+pri_0344,Human 1 Writing,Human 1 Writing
+pri_0345,Human 2 Writing,Human 2 Writing
+pri_0346,Muss,Muss
+pri_0347,T5-3B,T5-3B
+pri_0348,GPT-3-few-shot,GPT-3-few-shot
+pri_0349,GPT-3-zero-shot,GPT-3-zero-shot
+pri_0350,Human 1 Writing,Human 1 Writing
+pri_0351,Human 2 Writing,Human 2 Writing
+pri_0352,Muss,Muss
+pri_0353,T5-3B,T5-3B
+pri_0354,GPT-3-few-shot,GPT-3-few-shot
+pri_0355,GPT-3-zero-shot,GPT-3-zero-shot
+pri_0356,Human 1 Writing,Human 1 Writing
+pri_0357,Human 2 Writing,Human 2 Writing
+pri_0358,Muss,Muss
+pri_0359,T5-3B,T5-3B

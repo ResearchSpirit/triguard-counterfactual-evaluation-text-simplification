@@ -1,0 +1,11 @@
+Metric,Outputs,CDA_meaning,CDA_simplicity,CDA_fluency,CDA_macro_unseen,CDA_macro_seen,Leak_meaning,Leak_simplicity,Leak_fluency,Leak_macro,Selectivity_macro
+V0 Base (single head),1 value (tied across axes),0.4232,0.2997,0.55,0.4243,0.4452,0.0018,0.0011,0.0041,0.0023,0.5
+V1 Multi-head (human only),3 axes,0.4476,0.1751,0.5185,0.3804,0.3696,0.0026,0.0007,0.003,0.0021,0.4997
+V2 + Directional CF,3 axes,0.7266,0.4141,0.812,0.6509,0.7065,0.0082,0.0031,0.0222,0.0111,0.5068
+V3 TriGuard (full),3 axes,0.7573,0.4108,0.8352,0.6677,0.7384,0.0053,0.0012,0.0132,0.0066,0.4618
+Token-F1 vs source,1 value,0.4492,,,,,,,,,
+FKGL (negated),1 value,,0.8687,,,,,,,,
+Delta-FKGL,1 value,,0.8687,,,,,,,,
+BERTScore-F1 (vs source),1 value,0.9929,,,,,,,,,
+SLE,1 value,,0.9798,,,,,,,,
+Delta-SLE,1 value,,0.9798,,,,,,,,

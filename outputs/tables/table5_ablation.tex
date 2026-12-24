@@ -1,0 +1,14 @@
+\begin{table}
+\caption{Nested ablation. Each row adds exactly one component; everything else (encoder, split, optimiser, budget, auxiliary corpus) is held fixed.}
+\label{tab:table5_ablation}
+\begin{tabular}{lllllrrrrrr}
+\toprule
+Variant & Human & Multi-head & Direct. CF & Invariance & In-domain r (mean axes) & External r (mean axes) & CDA unseen (macro) & Leakage unseen (macro) & Selectivity (macro) & single\_seed \\
+\midrule
+V0 Base (single head) & Y & - & - & - & 0.042 & 0.004 & 0.424 & 0.002 & 0.500 & False \\
+V1 Multi-head (human only) & Y & Y & - & - & 0.112 & 0.078 & 0.380 & 0.002 & 0.500 & False \\
+V2 + Directional CF & Y & Y & Y & - & 0.116 & 0.462 & 0.651 & 0.011 & 0.507 & False \\
+V3 TriGuard (full) & Y & Y & Y & Y & 0.133 & 0.391 & 0.668 & 0.007 & 0.462 & False \\
+\bottomrule
+\end{tabular}
+\end{table}

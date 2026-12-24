@@ -1,0 +1,14 @@
+Metric,Type,r_meaning,r_simplicity,r_fluency,rho_meaning,rho_simplicity,rho_fluency,N_items,N_sources
+Length ratio,single-output baseline,0.427,0.064,0.216,0.353,-0.001,0.079,600,302
+Token-F1 vs source,single-output baseline,0.572,0.214,0.294,0.531,0.162,0.235,600,302
+FKGL (negated),single-output baseline,-0.211,-0.069,-0.093,-0.194,-0.066,-0.047,600,302
+Delta-FKGL,single-output baseline,-0.28,-0.023,-0.156,-0.285,-0.009,-0.155,600,302
+SARI,single-output baseline,0.517,0.298,0.32,0.491,0.283,0.273,600,302
+BERTScore-F1 (vs source),single-output baseline,0.766,0.496,0.594,0.775,0.479,0.534,600,302
+BERTScore-F1 (vs references),single-output baseline,0.751,0.564,0.634,0.758,0.568,0.595,600,302
+SLE,single-output baseline,-0.183,-0.029,-0.03,-0.173,-0.027,0.009,600,302
+Delta-SLE,single-output baseline,-0.311,-0.011,-0.111,-0.305,0.02,-0.098,600,302
+V0 Base (single head),"multi-axis (this work, zero-shot)",-0.085,0.077,0.02,-0.102,0.062,0.032,600,302
+V1 Multi-head (human only),"multi-axis (this work, zero-shot)",0.267,-0.064,0.03,0.276,-0.097,0.083,600,302
+V2 + Directional CF,"multi-axis (this work, zero-shot)",0.557,0.255,0.574,0.587,0.251,0.633,600,302
+V3 TriGuard (full),"multi-axis (this work, zero-shot)",0.566,0.174,0.432,0.575,0.161,0.509,600,302

@@ -1,0 +1,40 @@
+{
+  "config_hash": "342280c7034d",
+  "smoke_test": false,
+  "paper_mode": true,
+  "resolved_backbone": "microsoft/deberta-v3-base",
+  "backbone_fallback_used": false,
+  "purity_evidence": "human",
+  "purity_gate": {
+    "agreement_corruption": true,
+    "entity_substitution": true,
+    "function_word_deletion": true,
+    "lexical_complexification": true,
+    "negation_polarity": true,
+    "numerical_alteration": true,
+    "relation_reversal": false,
+    "syntactic_embedding": true,
+    "technical_term_substitution": true,
+    "word_order_corruption": true
+  },
+  "purity_weights": {
+    "agreement_corruption": 0.8036,
+    "entity_substitution": 0.7301,
+    "function_word_deletion": 0.6923,
+    "lexical_complexification": 0.7866,
+    "negation_polarity": 0.9017,
+    "numerical_alteration": 0.9716,
+    "relation_reversal": 0.0,
+    "syntactic_embedding": 0.6875,
+    "technical_term_substitution": 0.8026,
+    "word_order_corruption": 0.5365
+  },
+  "human_validation_file": "e34a118aedef1c73",
+  "split_hash": "90bf96d46e14d6b2",
+  "counterfactual_hash": "67f77b3f01565491",
+  "pairs_primary_hash": "3336177be5e2f973",
+  "pairs_auxiliary_hash": "51e42e036a71345f",
+  "training_signature": "0df97dd90d865a37",
+  "runs_root": "runs/0df97dd90d865a37",
+  "created_at": "2026-09-02T10:57:15Z"
+}

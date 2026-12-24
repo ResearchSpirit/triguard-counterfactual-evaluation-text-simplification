@@ -1,0 +1,20 @@
+\begin{table}
+\caption{Counterfactual direction accuracy (CDA) on UNSEEN perturbation families and cross-axis leakage. Single-output baselines have no non-target axis, so leakage is reported as n/a rather than fabricated; their CDA is reported only for the axis they claim to measure.}
+\label{tab:table4_counterfactual_robustness}
+\begin{tabular}{llrrrrrrrrrr}
+\toprule
+Metric & Outputs & CDA\_meaning & CDA\_simplicity & CDA\_fluency & CDA\_macro\_unseen & CDA\_macro\_seen & Leak\_meaning & Leak\_simplicity & Leak\_fluency & Leak\_macro & Selectivity\_macro \\
+\midrule
+V0 Base (single head) & 1 value (tied across axes) & 0.423 & 0.300 & 0.550 & 0.424 & 0.445 & 0.002 & 0.001 & 0.004 & 0.002 & 0.500 \\
+V1 Multi-head (human only) & 3 axes & 0.448 & 0.175 & 0.518 & 0.380 & 0.370 & 0.003 & 0.001 & 0.003 & 0.002 & 0.500 \\
+V2 + Directional CF & 3 axes & 0.727 & 0.414 & 0.812 & 0.651 & 0.707 & 0.008 & 0.003 & 0.022 & 0.011 & 0.507 \\
+V3 TriGuard (full) & 3 axes & 0.757 & 0.411 & 0.835 & 0.668 & 0.738 & 0.005 & 0.001 & 0.013 & 0.007 & 0.462 \\
+Token-F1 vs source & 1 value & 0.449 & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN \\
+FKGL (negated) & 1 value & NaN & 0.869 & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN \\
+Delta-FKGL & 1 value & NaN & 0.869 & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN \\
+BERTScore-F1 (vs source) & 1 value & 0.993 & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN \\
+SLE & 1 value & NaN & 0.980 & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN \\
+Delta-SLE & 1 value & NaN & 0.980 & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN \\
+\bottomrule
+\end{tabular}
+\end{table}

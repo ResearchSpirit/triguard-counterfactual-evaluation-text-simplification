@@ -1,0 +1,31 @@
+check,passed,required,detail
+Google Drive mounted,True,True,/content/drive/MyDrive/TriGuard
+Experiment config saved,True,True,342280c7034d
+Training signature recorded,True,True,0df97dd90d865a37 (evidence: human)
+Every completed run carries THIS training signature,True,True,no run was reused across a gate/backbone/data change
+Environment saved,True,True,
+Seed config saved,True,True,"(42, 1337, 2024)"
+Raw datasets present,True,True,4 files
+Dataset hashes recorded,True,True,5 entries
+Processed datasets present,True,True,
+Splits frozen and hashed,True,True,90bf96d46e14d6b2
+No train/test source leakage in any fold,True,True,verified by assertion in Section 7 for every fold
+No primary/external source overlap,True,True,0 shared sources
+Auxiliary corpus decontaminated against external benchmark,True,True,82 sources blocked
+Counterfactual train/test families disjoint,True,True,6 train / 4 unseen
+Counterfactual files present,True,True,2523 pairs
+Annotation sheet generated,True,True,180 pairs
+Human validation loaded (PAPER_MODE requirement),True,True,human-validated
+Axis-purity gate saved,True,True,
+All model runs completed,True,True,60/60
+Per-run predictions saved,True,True,
+Release checkpoint saved,True,False,
+Baseline predictions saved,True,True,9 metric columns
+Statistical outputs saved,True,True,69 tests
+All paper tables regenerated,True,True,9 tables
+All paper figures regenerated,True,True,13 figures
+RQ claim map generated,True,True,
+Not a smoke test,True,True,SMOKE_TEST=True produces pipeline-validation numbers only
+PAPER_MODE enabled,True,False,DEV mode: artifacts are PROVISIONAL
+Axis-purity gate is human-validated (required in PAPER_MODE),True,True,human
+Runs trained under the CURRENT purity evidence,True,True,signature 0df97dd90d865a37

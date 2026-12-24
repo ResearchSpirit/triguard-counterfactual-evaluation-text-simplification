@@ -1,0 +1,45 @@
+{
+  "captured_at": "2026-09-02T10:56:29Z",
+  "files": {
+    "simpda2022": {
+      "path": "/content/drive/MyDrive/TriGuard/data/raw/simpeval/simpDA_2022.csv",
+      "url": "https://raw.githubusercontent.com/Yao-Dou/LENS/master/data/simpDA_2022.csv",
+      "bytes": 519283,
+      "sha256": "9a214d3b67be55ce52f0b9cc1cd387a65ecd607b44b861a0d4e5d3269fe4cdbe",
+      "citation": "Maddela, Dou, Heineman, Xu (2023). LENS. ACL 2023.",
+      "license": "Public research release (github.com/Yao-Dou/LENS)"
+    },
+    "simpeval2022": {
+      "path": "/content/drive/MyDrive/TriGuard/data/raw/simpeval/simpeval_2022.csv",
+      "url": "https://raw.githubusercontent.com/Yao-Dou/LENS/master/data/simpeval_2022.csv",
+      "bytes": 198858,
+      "sha256": "205b20c27f7fb9caa9a42f9abdf4b52d16b4f53746dddb712d085a9f788fcb6a",
+      "citation": "Maddela et al. (2023). SimpEval-2022.",
+      "license": "Public research release (github.com/Yao-Dou/LENS)"
+    },
+    "simpeval_past": {
+      "path": "/content/drive/MyDrive/TriGuard/data/raw/simpeval/simpeval_past.csv",
+      "url": "https://raw.githubusercontent.com/Yao-Dou/LENS/master/data/simpeval_past.csv",
+      "bytes": 1256793,
+      "sha256": "85be6e62e592357d0dc3b77195d364bb67203ac019c13769ebd2fc31bc92f564",
+      "citation": "Maddela et al. (2023). SimpEval-past.",
+      "license": "Public research release (github.com/Yao-Dou/LENS)"
+    },
+    "simplicity_da": {
+      "path": "/content/drive/MyDrive/TriGuard/data/raw/simplicity_da/simplicity_DA.csv",
+      "url": "https://raw.githubusercontent.com/feralvam/metaeval-simplification/main/data/simplicity_DA.csv",
+      "bytes": 194059,
+      "sha256": "a2685421198193a11570aac07434ed25499f5120ba60d2329133ae8b489e57e9",
+      "citation": "Alva-Manchego, Scarton, Specia (2021). Computational Linguistics 47(4).",
+      "license": "CC BY-NC-SA 4.0"
+    },
+    "asset_references": {
+      "path": "/content/drive/MyDrive/TriGuard/data/raw/asset/asset_test_references.json",
+      "url": "https://huggingface.co/datasets/facebook/asset",
+      "bytes": 460457,
+      "sha256": "7d52bf0ecf38d10edb6e3bb319b92bcbcd3dd8a25390b7df2ba6bbe70e404a05",
+      "citation": "Alva-Manchego et al. (2020). ASSET. ACL 2020.",
+      "license": "CC BY-NC 4.0"
+    }
+  }
+}

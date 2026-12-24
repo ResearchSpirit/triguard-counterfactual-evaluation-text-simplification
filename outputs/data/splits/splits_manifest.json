@@ -1,0 +1,8 @@
+{
+  "path": "/content/drive/MyDrive/TriGuard/data/splits/splits_primary_342280c7034d.csv",
+  "sha256_16": "90bf96d46e14d6b2",
+  "n_folds": 5,
+  "protocol": "grouped_cv_over_source_sentences",
+  "seed": 42,
+  "frozen_at": "2026-09-02T10:56:53Z"
+}

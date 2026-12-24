@@ -1,0 +1,70 @@
+family,comparison,axis,diff,p,n,n_clusters,p_adj_bh,ci_lo,ci_hi,significant_bh
+PRIMARY-1 in-domain human r,V3 TriGuard (full) vs V0 Base (single head),meaning,-0.13617,0.058,360,60,0.09761,-0.27089,0.00323,False
+PRIMARY-1 in-domain human r,V3 TriGuard (full) vs V0 Base (single head),simplicity,0.37455,0.0,360,60,0.0,0.23706,0.49921,True
+PRIMARY-1 in-domain human r,V3 TriGuard (full) vs V0 Base (single head),fluency,0.01663,0.876,360,60,0.95738,-0.15694,0.18815,False
+PRIMARY-1 in-domain human r,V3 TriGuard (full) vs V1 Multi-head (human only),meaning,-0.06382,0.322,360,60,0.45343,-0.18442,0.05156,False
+PRIMARY-1 in-domain human r,V3 TriGuard (full) vs V1 Multi-head (human only),simplicity,-0.02283,0.552,360,60,0.66821,-0.10166,0.04617,False
+PRIMARY-1 in-domain human r,V3 TriGuard (full) vs V1 Multi-head (human only),fluency,0.06515,0.377,360,60,0.49081,-0.06613,0.19313,False
+PRIMARY-1 in-domain human r,V3 TriGuard (full) vs V2 + Directional CF,meaning,-0.06719,0.236,360,60,0.36187,-0.17468,0.03724,False
+PRIMARY-1 in-domain human r,V3 TriGuard (full) vs V2 + Directional CF,simplicity,0.02513,0.43,360,60,0.53945,-0.04113,0.08272,False
+PRIMARY-1 in-domain human r,V3 TriGuard (full) vs V2 + Directional CF,fluency,0.03047,0.679,360,60,0.76805,-0.08739,0.14896,False
+PRIMARY-1 in-domain human r,V3 TriGuard (full) vs Length ratio,meaning,-0.37783,0.0,360,60,0.0,-0.51692,-0.22638,True
+PRIMARY-1 in-domain human r,V3 TriGuard (full) vs Length ratio,simplicity,0.91028,0.0,360,60,0.0,0.79295,1.02264,True
+PRIMARY-1 in-domain human r,V3 TriGuard (full) vs Length ratio,fluency,0.11331,0.23,360,60,0.36068,-0.0677,0.2894,False
+PRIMARY-1 in-domain human r,V3 TriGuard (full) vs Token-F1 vs source,meaning,-0.29175,0.0,360,60,0.0,-0.39376,-0.1898,True
+PRIMARY-1 in-domain human r,V3 TriGuard (full) vs Token-F1 vs source,simplicity,1.02329,0.0,360,60,0.0,0.87284,1.1829,True
+PRIMARY-1 in-domain human r,V3 TriGuard (full) vs Token-F1 vs source,fluency,0.0073,0.98,360,60,0.988,-0.19366,0.21152,False
+PRIMARY-1 in-domain human r,V3 TriGuard (full) vs FKGL (negated),meaning,0.02856,0.605,360,60,0.70754,-0.08837,0.15229,False
+PRIMARY-1 in-domain human r,V3 TriGuard (full) vs FKGL (negated),simplicity,0.08757,0.128,360,60,0.21029,-0.02046,0.20948,False
+PRIMARY-1 in-domain human r,V3 TriGuard (full) vs FKGL (negated),fluency,-0.05259,0.344,360,60,0.47472,-0.16707,0.05504,False
+PRIMARY-1 in-domain human r,V3 TriGuard (full) vs Delta-FKGL,meaning,0.06004,0.363,360,60,0.49081,-0.06078,0.19225,False
+PRIMARY-1 in-domain human r,V3 TriGuard (full) vs Delta-FKGL,simplicity,0.1749,0.01,360,60,0.01816,0.04485,0.30653,True
+PRIMARY-1 in-domain human r,V3 TriGuard (full) vs Delta-FKGL,fluency,-0.00294,0.974,360,60,0.988,-0.14364,0.12277,False
+PRIMARY-1 in-domain human r,V3 TriGuard (full) vs SARI,meaning,-0.1711,0.009,360,60,0.01678,-0.28942,-0.03818,True
+PRIMARY-1 in-domain human r,V3 TriGuard (full) vs SARI,simplicity,0.49701,0.0,360,60,0.0,0.36382,0.64766,True
+PRIMARY-1 in-domain human r,V3 TriGuard (full) vs SARI,fluency,0.00631,0.988,360,60,0.988,-0.156,0.17256,False
+PRIMARY-1 in-domain human r,V3 TriGuard (full) vs BERTScore-F1 (vs source),meaning,-0.38207,0.0,360,60,0.0,-0.47978,-0.28211,True
+PRIMARY-1 in-domain human r,V3 TriGuard (full) vs BERTScore-F1 (vs source),simplicity,0.98255,0.0,360,60,0.0,0.83251,1.13388,True
+PRIMARY-1 in-domain human r,V3 TriGuard (full) vs BERTScore-F1 (vs source),fluency,-0.0528,0.581,360,60,0.69119,-0.22895,0.14386,False
+PRIMARY-1 in-domain human r,V3 TriGuard (full) vs BERTScore-F1 (vs references),meaning,-0.26291,0.0,360,60,0.0,-0.37184,-0.15107,True
+PRIMARY-1 in-domain human r,V3 TriGuard (full) vs BERTScore-F1 (vs references),simplicity,0.6051,0.0,360,60,0.0,0.46111,0.75913,True
+PRIMARY-1 in-domain human r,V3 TriGuard (full) vs BERTScore-F1 (vs references),fluency,-0.09782,0.314,360,60,0.45343,-0.28369,0.08667,False
+PRIMARY-1 in-domain human r,V3 TriGuard (full) vs SLE,meaning,0.1798,0.016,360,60,0.02831,0.03492,0.33593,True
+PRIMARY-1 in-domain human r,V3 TriGuard (full) vs SLE,simplicity,0.04305,0.387,360,60,0.4945,-0.05851,0.14878,False
+PRIMARY-1 in-domain human r,V3 TriGuard (full) vs SLE,fluency,0.01723,0.844,360,60,0.93929,-0.13698,0.16438,False
+PRIMARY-1 in-domain human r,V3 TriGuard (full) vs Delta-SLE,meaning,0.19958,0.004,360,60,0.00812,0.04226,0.37236,True
+PRIMARY-1 in-domain human r,V3 TriGuard (full) vs Delta-SLE,simplicity,-0.01137,0.888,360,60,0.95738,-0.11894,0.10123,False
+PRIMARY-1 in-domain human r,V3 TriGuard (full) vs Delta-SLE,fluency,0.00791,0.919,360,60,0.97555,-0.14893,0.16412,False
+PRIMARY-2 cross-dataset human r,V3 TriGuard (full) vs V0 Base (single head),meaning,0.73354,0.0,600,302,0.0,0.65554,0.80799,True
+PRIMARY-2 cross-dataset human r,V3 TriGuard (full) vs V0 Base (single head),simplicity,0.01013,0.542,600,302,0.66782,-0.02132,0.04148,False
+PRIMARY-2 cross-dataset human r,V3 TriGuard (full) vs V0 Base (single head),fluency,0.32639,0.0,600,302,0.0,0.27588,0.37833,True
+PRIMARY-2 cross-dataset human r,V3 TriGuard (full) vs V1 Multi-head (human only),meaning,0.15854,0.0,600,302,0.0,0.10421,0.21135,True
+PRIMARY-2 cross-dataset human r,V3 TriGuard (full) vs V1 Multi-head (human only),simplicity,0.24338,0.0,600,302,0.0,0.20503,0.28106,True
+PRIMARY-2 cross-dataset human r,V3 TriGuard (full) vs V1 Multi-head (human only),fluency,0.40495,0.0,600,302,0.0,0.34718,0.46595,True
+PRIMARY-2 cross-dataset human r,V3 TriGuard (full) vs V2 + Directional CF,meaning,-0.00921,0.374,600,302,0.49081,-0.03104,0.01067,False
+PRIMARY-2 cross-dataset human r,V3 TriGuard (full) vs V2 + Directional CF,simplicity,-0.07223,0.0,600,302,0.0,-0.08722,-0.05815,True
+PRIMARY-2 cross-dataset human r,V3 TriGuard (full) vs V2 + Directional CF,fluency,-0.1625,0.0,600,302,0.0,-0.20179,-0.1251,True
+SECONDARY-3 CDA (unseen),V3 TriGuard (full) vs V0 Base (single head),meaning,0.33412,0.0,423,53,0.0,0.2775,0.39006,True
+"SECONDARY-4 leakage (unseen, lower better)",V3 TriGuard (full) vs V0 Base (single head),meaning,0.00352,0.0,423,53,0.0,0.00211,0.00526,True
+SECONDARY-3 CDA (unseen),V3 TriGuard (full) vs V0 Base (single head),simplicity,0.11111,0.057,99,35,0.09761,-0.00441,0.21856,False
+"SECONDARY-4 leakage (unseen, lower better)",V3 TriGuard (full) vs V0 Base (single head),simplicity,0.0001,0.677,99,35,0.76805,-0.0003,0.00052,False
+SECONDARY-3 CDA (unseen),V3 TriGuard (full) vs V0 Base (single head),fluency,0.28519,0.0,360,60,0.0,0.24444,0.32593,True
+"SECONDARY-4 leakage (unseen, lower better)",V3 TriGuard (full) vs V0 Base (single head),fluency,0.00918,0.0,360,60,0.0,0.00657,0.01194,True
+SECONDARY-3 CDA (unseen),V3 TriGuard (full) vs V0 Base (single head),macro,0.28912,0.0,882,60,0.0,0.24811,0.3297,True
+"SECONDARY-4 leakage (unseen, lower better)",V3 TriGuard (full) vs V0 Base (single head),macro,0.00545,0.0,882,60,0.0,0.00379,0.00732,True
+SECONDARY-3 CDA (unseen),V3 TriGuard (full) vs V1 Multi-head (human only),meaning,0.30969,0.0,423,53,0.0,0.2474,0.37205,True
+"SECONDARY-4 leakage (unseen, lower better)",V3 TriGuard (full) vs V1 Multi-head (human only),meaning,0.00272,0.0,423,53,0.0,0.00124,0.00457,True
+SECONDARY-3 CDA (unseen),V3 TriGuard (full) vs V1 Multi-head (human only),simplicity,0.23569,0.0,99,35,0.0,0.13263,0.33765,True
+"SECONDARY-4 leakage (unseen, lower better)",V3 TriGuard (full) vs V1 Multi-head (human only),simplicity,0.00046,0.005,99,35,0.00986,0.0001,0.00085,True
+SECONDARY-3 CDA (unseen),V3 TriGuard (full) vs V1 Multi-head (human only),fluency,0.31667,0.0,360,60,0.0,0.25646,0.37407,True
+"SECONDARY-4 leakage (unseen, lower better)",V3 TriGuard (full) vs V1 Multi-head (human only),fluency,0.01029,0.0,360,60,0.0,0.00762,0.01293,True
+SECONDARY-3 CDA (unseen),V3 TriGuard (full) vs V1 Multi-head (human only),macro,0.30423,0.0,882,60,0.0,0.24594,0.358,True
+"SECONDARY-4 leakage (unseen, lower better)",V3 TriGuard (full) vs V1 Multi-head (human only),macro,0.00556,0.0,882,60,0.0,0.00388,0.0074,True
+SECONDARY-3 CDA (unseen),V3 TriGuard (full) vs V2 + Directional CF,meaning,0.03073,0.171,423,53,0.2744,-0.0127,0.07159,False
+"SECONDARY-4 leakage (unseen, lower better)",V3 TriGuard (full) vs V2 + Directional CF,meaning,-0.00289,0.007,423,53,0.01342,-0.00508,-0.00077,True
+SECONDARY-3 CDA (unseen),V3 TriGuard (full) vs V2 + Directional CF,simplicity,-0.00337,0.938,99,35,0.98064,-0.06463,0.05926,False
+"SECONDARY-4 leakage (unseen, lower better)",V3 TriGuard (full) vs V2 + Directional CF,simplicity,-0.00191,0.0,99,35,0.0,-0.00418,-0.00041,True
+SECONDARY-3 CDA (unseen),V3 TriGuard (full) vs V2 + Directional CF,fluency,0.02315,0.316,360,60,0.45343,-0.02222,0.06574,False
+"SECONDARY-4 leakage (unseen, lower better)",V3 TriGuard (full) vs V2 + Directional CF,fluency,-0.00891,0.0,360,60,0.0,-0.01276,-0.00496,True
+SECONDARY-3 CDA (unseen),V3 TriGuard (full) vs V2 + Directional CF,macro,0.02381,0.242,882,60,0.363,-0.01643,0.0637,False
+"SECONDARY-4 leakage (unseen, lower better)",V3 TriGuard (full) vs V2 + Directional CF,macro,-0.00524,0.0,882,60,0.0,-0.00781,-0.00265,True

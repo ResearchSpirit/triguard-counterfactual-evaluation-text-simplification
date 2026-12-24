@@ -1,0 +1,142 @@
+{
+  "length_ratio": {
+    "key": "length_ratio",
+    "label": "Length ratio",
+    "category": "trivial",
+    "reference_free": true,
+    "axis_claim": null,
+    "status": "available",
+    "source": "this notebook",
+    "notes": "|y| / |x| in words; a sanity anchor, not a quality metric"
+  },
+  "token_f1_source": {
+    "key": "token_f1_source",
+    "label": "Token-F1 vs source",
+    "category": "trivial",
+    "reference_free": true,
+    "axis_claim": "meaning",
+    "status": "available",
+    "source": "this notebook",
+    "notes": "lexical overlap with the source"
+  },
+  "fkgl": {
+    "key": "fkgl",
+    "label": "FKGL (negated)",
+    "category": "readability",
+    "reference_free": true,
+    "axis_claim": "simplicity",
+    "status": "available",
+    "source": "textstat",
+    "notes": "reported as -FKGL so that higher = simpler, matching the other metrics"
+  },
+  "delta_fkgl": {
+    "key": "delta_fkgl",
+    "label": "Delta-FKGL",
+    "category": "readability",
+    "reference_free": true,
+    "axis_claim": "simplicity",
+    "status": "available",
+    "source": "textstat",
+    "notes": "FKGL(x) - FKGL(y); higher = more simplification"
+  },
+  "sari": {
+    "key": "sari",
+    "label": "SARI",
+    "category": "classical edit-based",
+    "reference_free": false,
+    "axis_claim": null,
+    "status": "available",
+    "source": "embedded reference implementation (unit-tested)",
+    "notes": "reference-based; leave-one-out human references on the primary corpus"
+  },
+  "sle": {
+    "key": "sle",
+    "label": "SLE",
+    "category": "simplicity-specific learned",
+    "reference_free": true,
+    "axis_claim": "simplicity",
+    "status": "available",
+    "source": "liamcripwell/sle-base",
+    "notes": "Cripwell et al., EMNLP 2023; raw simplicity-level estimate of y"
+  },
+  "sle_delta": {
+    "key": "sle_delta",
+    "label": "Delta-SLE",
+    "category": "simplicity-specific learned",
+    "reference_free": true,
+    "axis_claim": "simplicity",
+    "status": "available",
+    "source": "liamcripwell/sle-base",
+    "notes": "SLE(y) - SLE(x); the form the SLE authors recommend for system evaluation"
+  },
+  "bertscore_src": {
+    "key": "bertscore_src",
+    "label": "BERTScore-F1 (vs source)",
+    "category": "semantic",
+    "reference_free": true,
+    "axis_claim": "meaning",
+    "status": "available",
+    "source": "bert-score",
+    "notes": "reference-free meaning proxy: similarity between y and x"
+  },
+  "bertscore_ref": {
+    "key": "bertscore_ref",
+    "label": "BERTScore-F1 (vs references)",
+    "category": "semantic",
+    "reference_free": false,
+    "axis_claim": "meaning",
+    "status": "available",
+    "source": "bert-score",
+    "notes": "multi-reference, raw (not baseline-rescaled)"
+  },
+  "lens": {
+    "key": "lens",
+    "label": "LENS",
+    "category": "learned TS metric",
+    "reference_free": false,
+    "axis_claim": null,
+    "status": "failed",
+    "source": "lens-metric + davidheineman/lens",
+    "notes": "Maddela et al., ACL 2023; reference-based, rescaled 0-100 | isolated run failed: AttributeError: Caught AttributeError in DataLoader worker process 0.\nOriginal Traceback (most recent call last):\n  File \"/usr/local/lib/python3.13/dist-packages/torch/utils/data/_utils/worker.py\", line 358, in _worker_loop\n    data = fetcher.fetch(index)  # type: ignore[possibly-undefined]\n  File \" | isolated run failed: AttributeError: Caught AttributeError in DataLoader worker process 0.\nOriginal Traceback (most recent call last):\n  File \"/usr/local/lib/python3.13/dist-packages/torch/utils/data/_utils/worker.py\", line 358, in _worker_loop\n    data = fetcher.fetch(index)  # type: ignore[possibly-undefined]\n  File \""
+  },
+  "lens_salsa": {
+    "key": "lens_salsa",
+    "label": "LENS-SALSA",
+    "category": "edit-aware learned metric",
+    "reference_free": true,
+    "axis_claim": null,
+    "status": "failed",
+    "source": "lens-metric + davidheineman/lens-salsa",
+    "notes": "Heineman et al., EMNLP 2023; reference-free | isolated run failed: AttributeError: Caught AttributeError in DataLoader worker process 0.\nOriginal Traceback (most recent call last):\n  File \"/usr/local/lib/python3.13/dist-packages/torch/utils/data/_utils/worker.py\", line 358, in _worker_loop\n    data = fetcher.fetch(index)  # type: ignore[possibly-undefined]\n  File \" | isolated run failed: AttributeError: Caught AttributeError in DataLoader worker process 0.\nOriginal Traceback (most recent call last):\n  File \"/usr/local/lib/python3.13/dist-packages/torch/utils/data/_utils/worker.py\", line 358, in _worker_loop\n    data = fetcher.fetch(index)  # type: ignore[possibly-undefined]\n  File \""
+  },
+  "referee": {
+    "key": "referee",
+    "label": "REFeREE",
+    "category": "reference-free learned",
+    "reference_free": true,
+    "axis_claim": null,
+    "status": "requires_manual_checkpoint",
+    "source": "i-need-sleep/referee",
+    "notes": "Place the authors' pretrained.bin at /content/drive/MyDrive/TriGuard/baselines/cache/referee_pretrained.bin to enable. Huang & Kochmar, LREC-COLING 2024."
+  },
+  "siera": {
+    "key": "siera",
+    "label": "SIERA",
+    "category": "ranking + edit augmentation",
+    "reference_free": true,
+    "axis_claim": "simplicity",
+    "status": "no_public_checkpoint",
+    "source": "Yamanaka & Tokunaga, READI @ LREC-COLING 2024",
+    "notes": "No public model checkpoint or runnable inference release was found. SIERA is therefore discussed in Related Work as the closest novelty threat, but is NOT reported as a numerical baseline. Inventing its scores would be fabrication."
+  },
+  "llm_judge": {
+    "key": "llm_judge",
+    "label": "Small open-weight LLM judge",
+    "category": "LLM-as-a-judge",
+    "reference_free": true,
+    "axis_claim": null,
+    "status": "not_run",
+    "source": "-",
+    "notes": "Out of scope for this compute budget; a single-GPU open-weight judge is identified as future work rather than approximated here."
+  }
+}

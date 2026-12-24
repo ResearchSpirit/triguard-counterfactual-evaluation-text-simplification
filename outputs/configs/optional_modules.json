@@ -1,0 +1,14 @@
+{
+  "SALSA": {
+    "enabled": false,
+    "status": "requires_manual_acquisition",
+    "reason": "Edit-level success/failure annotations are not committed to the public repository tree.",
+    "manual_instructions": "Obtain salsa.json from https://github.com/davidheineman/salsa (see its README / salsa-eval.com) and place it at /content/drive/MyDrive/TriGuard/data/raw/salsa/salsa.json, then set RUN_SALSA_MODULE = True."
+  },
+  "APPLS": {
+    "enabled": false,
+    "status": "requires_manual_construction",
+    "reason": "Only a 10-row perturbation example is public; the full testbed must be regenerated with the authors' pipeline over PubMed data (different domain from this study).",
+    "manual_instructions": "Regenerate with https://github.com/LinguisticAnomalies/APPLS and place the resulting CSV at /content/drive/MyDrive/TriGuard/data/raw/appls/appls_perturbations.csv, then set RUN_APPLS_MODULE = True."
+  }
+}

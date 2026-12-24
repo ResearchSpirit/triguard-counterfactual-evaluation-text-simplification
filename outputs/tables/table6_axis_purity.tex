@@ -1,0 +1,20 @@
+\begin{table}
+\caption{Human axis-purity validation per perturbation family. target_effect is SIGNED by the family's declared expected_direction, so a positive value means the annotators observed the intended degradation. ac2_target is Gwet's AC2 with ordinal weights on the declared -2..+2 scale, and is the statistic the gate requires to clear a pre-registered floor; alpha_target is Krippendorff's ordinal alpha, reported for comparison only. Alpha does not gate because it draws its chance term from the observed marginals and so degenerates under high agreement: on this design it scores uniform noise above the floor and unanimity as undefined.}
+\label{tab:table6_axis_purity}
+\begin{tabular}{lllrrrrrrrrrrrrll}
+\toprule
+perturbation\_family & target\_axis & family\_role & n\_pairs & mean\_delta\_meaning & mean\_delta\_simplicity & mean\_delta\_fluency & expected\_direction & target\_effect & mean\_nontarget\_effect & leakage\_ratio & ac2\_target & alpha\_target & AXIS\_PURE & PURITY\_WEIGHT & gate\_reason & evidence \\
+\midrule
+agreement\_corruption & fluency & train & 18 & 0.000 & -0.204 & -1.296 & -1 & 1.296 & 0.102 & 0.079 & 0.747 & -0.366 & True & 0.804 & passes all three criteria & human\_annotation \\
+function\_word\_deletion & fluency & train & 18 & -0.037 & -0.259 & -1.204 & -1 & 1.204 & 0.148 & 0.123 & 0.890 & -0.009 & True & 0.692 & passes all three criteria & human\_annotation \\
+word\_order\_corruption & fluency & unseen\_test & 18 & 0.000 & -0.611 & -1.648 & -1 & 1.648 & 0.306 & 0.185 & 0.747 & -0.435 & True & 0.536 & passes all three criteria & human\_annotation \\
+entity\_substitution & meaning & train & 18 & -1.630 & -0.093 & -0.259 & -1 & 1.630 & 0.176 & 0.108 & 0.744 & -0.403 & True & 0.730 & passes all three criteria & human\_annotation \\
+negation\_polarity & meaning & train & 18 & -1.648 & -0.056 & -0.074 & -1 & 1.648 & 0.065 & 0.039 & 0.747 & -0.435 & True & 0.902 & passes all three criteria & human\_annotation \\
+numerical\_alteration & meaning & unseen\_test & 18 & -1.630 & -0.018 & -0.018 & -1 & 1.630 & 0.018 & 0.011 & 0.744 & -0.403 & True & 0.972 & passes all three criteria & human\_annotation \\
+relation\_reversal & meaning & unseen\_test & 18 & -0.944 & -0.278 & -0.741 & -1 & 0.944 & 0.509 & 0.539 & 0.725 & 0.628 & False & 0.000 & cross-axis ratio 0.54 > 0.4 & human\_annotation \\
+lexical\_complexification & simplicity & train & 18 & -0.018 & -0.759 & -0.111 & -1 & 0.759 & 0.065 & 0.085 & 0.669 & -0.353 & True & 0.787 & passes all three criteria & human\_annotation \\
+syntactic\_embedding & simplicity & train & 18 & -0.018 & -1.630 & -0.389 & -1 & 1.630 & 0.204 & 0.125 & 0.744 & -0.403 & True & 0.688 & passes all three criteria & human\_annotation \\
+technical\_term\_substitution & simplicity & unseen\_test & 18 & -0.018 & -0.704 & -0.093 & -1 & 0.704 & 0.056 & 0.079 & 0.722 & -0.408 & True & 0.803 & passes all three criteria & human\_annotation \\
+\bottomrule
+\end{tabular}
+\end{table}

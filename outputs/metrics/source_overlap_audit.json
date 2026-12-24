@@ -1,0 +1,18 @@
+{
+  "counts": {
+    "primary_vs_external": 0,
+    "primary_vs_auxiliary": 0,
+    "auxiliary_vs_external": 82
+  },
+  "aux_blocklist_size": 82,
+  "note": "Blocked sources are removed from the auxiliary corpus in Section 6c.",
+  "examples": {
+    "primary_vs_external": [],
+    "primary_vs_auxiliary": [],
+    "auxiliary_vs_external": [
+      "a fee is the price one pays as remuneration for services, especially the honorarium paid to a doctor, lawyer, consultant, or other member of a learned profession.",
+      "a matchbook is a small cardboard folder (matchcover) enclosing a quantity of matches and having a coarse striking surface on the exterior.",
+      "aliteracy (sometimes spelled alliteracy) is the state of being able to read but being uninterested in doing so."
+    ]
+  }
+}

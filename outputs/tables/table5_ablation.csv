@@ -1,0 +1,5 @@
+Variant,Human,Multi-head,Direct. CF,Invariance,In-domain r (mean axes),External r (mean axes),CDA unseen (macro),Leakage unseen (macro),Selectivity (macro),single_seed
+V0 Base (single head),Y,-,-,-,0.0416,0.0043,0.4243,0.0023,0.5,False
+V1 Multi-head (human only),Y,Y,-,-,0.1115,0.0777,0.3804,0.0021,0.4997,False
+V2 + Directional CF,Y,Y,Y,-,0.1155,0.4621,0.6509,0.0111,0.5068,False
+V3 TriGuard (full),Y,Y,Y,Y,0.133,0.3908,0.6677,0.0066,0.4618,False

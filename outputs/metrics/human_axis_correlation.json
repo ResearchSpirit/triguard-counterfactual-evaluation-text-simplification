@@ -1,0 +1,36 @@
+{
+  "simpda2022": {
+    "meaning": {
+      "meaning": 1.0,
+      "simplicity": -0.0398,
+      "fluency": 0.3127
+    },
+    "simplicity": {
+      "meaning": -0.0398,
+      "simplicity": 1.0,
+      "fluency": 0.174
+    },
+    "fluency": {
+      "meaning": 0.3127,
+      "simplicity": 0.174,
+      "fluency": 1.0
+    }
+  },
+  "simplicity_da": {
+    "meaning": {
+      "meaning": 1.0,
+      "simplicity": 0.7437,
+      "fluency": 0.6614
+    },
+    "simplicity": {
+      "meaning": 0.7437,
+      "simplicity": 1.0,
+      "fluency": 0.7564
+    },
+    "fluency": {
+      "meaning": 0.6614,
+      "simplicity": 0.7564,
+      "fluency": 1.0
+    }
+  }
+}

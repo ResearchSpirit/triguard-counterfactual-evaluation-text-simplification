@@ -1,0 +1,12 @@
+{
+  "seed_list": [
+    42,
+    1337,
+    2024
+  ],
+  "primary_seed": 42,
+  "bootstrap_seed": 20260916,
+  "cudnn_deterministic": true,
+  "cudnn_benchmark": false,
+  "note": "Bitwise determinism across different GPUs/cuDNN versions is not guaranteed; all headline numbers are reported as mean +- SD over seeds."
+}

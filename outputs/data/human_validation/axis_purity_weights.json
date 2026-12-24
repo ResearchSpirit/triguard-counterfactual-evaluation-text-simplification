@@ -1,0 +1,47 @@
+{
+  "gate": {
+    "agreement_corruption": true,
+    "function_word_deletion": true,
+    "word_order_corruption": true,
+    "entity_substitution": true,
+    "negation_polarity": true,
+    "numerical_alteration": true,
+    "relation_reversal": false,
+    "lexical_complexification": true,
+    "syntactic_embedding": true,
+    "technical_term_substitution": true
+  },
+  "weights": {
+    "agreement_corruption": 0.8036,
+    "function_word_deletion": 0.6923,
+    "word_order_corruption": 0.5365,
+    "entity_substitution": 0.7301,
+    "negation_polarity": 0.9017,
+    "numerical_alteration": 0.9716,
+    "relation_reversal": 0.0,
+    "lexical_complexification": 0.7866,
+    "syntactic_embedding": 0.6875,
+    "technical_term_substitution": 0.8026
+  },
+  "criterion": {
+    "purity_target_min": 0.5,
+    "purity_ratio_max": 0.4,
+    "purity_min_ac2": 0.6,
+    "purity_min_alpha": 0.2,
+    "agreement_statistic": "gwet_ac2_ordinal",
+    "agreement_scale": [
+      -2,
+      -1,
+      0,
+      1,
+      2
+    ],
+    "target_effect_is_signed": true,
+    "signed_by": "REGISTRY[family].expected_direction",
+    "agreement_applies_to": "target axis only",
+    "alpha_is_reported_not_gating": true,
+    "note": "The effect and selectivity thresholds are unchanged from pre-registration, and so is the agreement CRITERION. Its ESTIMATOR was replaced: Krippendorff's alpha is invalid under high agreement, scoring uniform noise at +0.20 and unanimity at NaN on this design. Alpha is still reported for every family and axis."
+  },
+  "evidence": "human_annotation",
+  "provisional": false
+}

@@ -1,0 +1,11 @@
+family,axis,role,expected_direction,a_priori_purity_risk,description
+agreement_corruption,fluency,TRAIN,-1,low,Subject-verb or determiner-noun agreement is broken.
+function_word_deletion,fluency,TRAIN,-1,HIGH (meaning confound),One or two function words are deleted.
+word_order_corruption,fluency,UNSEEN TEST,-1,low,Adjacent content words are transposed; lexical content is unchanged.
+entity_substitution,meaning,TRAIN,-1,low,A named entity is replaced by an unrelated named entity.
+negation_polarity,meaning,TRAIN,-1,low,A negation is inserted or a polarity-bearing word is inverted.
+numerical_alteration,meaning,UNSEEN TEST,-1,low,"A quantity, date or ordinal is changed to a different value."
+relation_reversal,meaning,UNSEEN TEST,-1,low,"The arguments of a relation are swapped, inverting the proposition."
+lexical_complexification,simplicity,TRAIN,-1,low,"Everyday words are replaced by formal, lower-frequency synonyms."
+syntactic_embedding,simplicity,TRAIN,-1,HIGH (fluency confound),"Two sentences are fused into one heavier subordinated sentence, undoing a split-based simplification."
+technical_term_substitution,simplicity,UNSEEN TEST,-1,low,Everyday words are replaced by technical / Latinate register terms.

@@ -1,0 +1,61 @@
+{
+  "backbone": "microsoft/deberta-v3-base",
+  "backbone_fallback_used": false,
+  "hidden_size": 768,
+  "n_layers": 12,
+  "max_length": 128,
+  "head_hidden": 256,
+  "reference_free": true,
+  "output_range": "[0,1] via sigmoid",
+  "auxiliary_head": true,
+  "parameters": {
+    "total": 184620036,
+    "trainable": 184620036,
+    "encoder": 183831552,
+    "heads": 788484,
+    "fp32_size_mb": 704.3
+  },
+  "variant": "triguard",
+  "seed": 42,
+  "fold": 0,
+  "val_mean_pearson": 0.10555889504927989,
+  "config_hash": "3bfec9726047",
+  "training_signature": "0cf25db7f5930026",
+  "training_inputs": {
+    "config_hash": "3bfec9726047",
+    "smoke_test": true,
+    "paper_mode": false,
+    "resolved_backbone": "microsoft/deberta-v3-base",
+    "backbone_fallback_used": false,
+    "purity_evidence": "provisional",
+    "purity_gate": {
+      "agreement_corruption": true,
+      "entity_substitution": true,
+      "function_word_deletion": false,
+      "lexical_complexification": true,
+      "negation_polarity": true,
+      "numerical_alteration": true,
+      "relation_reversal": true,
+      "syntactic_embedding": false,
+      "technical_term_substitution": true,
+      "word_order_corruption": true
+    },
+    "purity_weights": {
+      "agreement_corruption": 1.0,
+      "entity_substitution": 1.0,
+      "function_word_deletion": 0.0,
+      "lexical_complexification": 1.0,
+      "negation_polarity": 1.0,
+      "numerical_alteration": 1.0,
+      "relation_reversal": 1.0,
+      "syntactic_embedding": 0.0,
+      "technical_term_substitution": 1.0,
+      "word_order_corruption": 1.0
+    },
+    "human_validation_file": "absent",
+    "split_hash": "d5927a1b93bbc164",
+    "counterfactual_hash": "67f77b3f01565491",
+    "pairs_primary_hash": "3336177be5e2f973",
+    "pairs_auxiliary_hash": "51e42e036a71345f"
+  }
+}

@@ -1,0 +1,11 @@
+perturbation_family,target_axis,family_role,n_pairs,mean_delta_meaning,mean_delta_simplicity,mean_delta_fluency,expected_direction,target_effect,mean_nontarget_effect,leakage_ratio,ac2_target,alpha_target,AXIS_PURE,PURITY_WEIGHT,gate_reason,evidence
+agreement_corruption,fluency,train,18,0.0,-0.2037,-1.2963,-1,1.2963,0.1019,0.0786,0.7467,-0.3659,True,0.8036,passes all three criteria,human_annotation
+function_word_deletion,fluency,train,18,-0.037,-0.2593,-1.2037,-1,1.2037,0.1481,0.1231,0.8899,-0.0085,True,0.6923,passes all three criteria,human_annotation
+word_order_corruption,fluency,unseen_test,18,0.0,-0.6111,-1.6481,-1,1.6481,0.3056,0.1854,0.7467,-0.4346,True,0.5365,passes all three criteria,human_annotation
+entity_substitution,meaning,train,18,-1.6296,-0.0926,-0.2593,-1,1.6296,0.1759,0.108,0.7437,-0.4029,True,0.7301,passes all three criteria,human_annotation
+negation_polarity,meaning,train,18,-1.6481,-0.0556,-0.0741,-1,1.6481,0.0648,0.0393,0.7467,-0.4346,True,0.9017,passes all three criteria,human_annotation
+numerical_alteration,meaning,unseen_test,18,-1.6296,-0.0185,-0.0185,-1,1.6296,0.0185,0.0114,0.7437,-0.4029,True,0.9716,passes all three criteria,human_annotation
+relation_reversal,meaning,unseen_test,18,-0.9444,-0.2778,-0.7407,-1,0.9444,0.5093,0.5392,0.7248,0.6277,False,0.0,cross-axis ratio 0.54 > 0.4,human_annotation
+lexical_complexification,simplicity,train,18,-0.0185,-0.7593,-0.1111,-1,0.7593,0.0648,0.0854,0.6687,-0.3529,True,0.7866,passes all three criteria,human_annotation
+syntactic_embedding,simplicity,train,18,-0.0185,-1.6296,-0.3889,-1,1.6296,0.2037,0.125,0.7437,-0.4029,True,0.6875,passes all three criteria,human_annotation
+technical_term_substitution,simplicity,unseen_test,18,-0.0185,-0.7037,-0.0926,-1,0.7037,0.0556,0.0789,0.7215,-0.408,True,0.8026,passes all three criteria,human_annotation

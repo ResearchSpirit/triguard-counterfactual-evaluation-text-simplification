@@ -1,0 +1,26 @@
+{
+  "primary": {
+    "corpus": "SimpDA-2022",
+    "native": "DA 0-100 (3 annotators)",
+    "transform": "mean over annotators, / 100",
+    "n": 360
+  },
+  "external": {
+    "corpus": "Simplicity-DA",
+    "native": "DA 0-100 (15 annotators, pre-averaged)",
+    "transform": "/ 100",
+    "n": 600
+  },
+  "auxiliary": {
+    "corpus": "SimpEval-past",
+    "native": "DA 0-100 overall (5 annotators)",
+    "transform": "mean over annotators, / 100; separate auxiliary head only",
+    "n": 432,
+    "rows_removed_for_contamination": 1968
+  },
+  "not_done": [
+    "raw scales from different corpora are never pooled into one training target",
+    "SimpEval-past overall ratings are never mapped onto meaning/simplicity/fluency",
+    "no per-corpus rescaling is applied that would inflate cross-dataset correlation"
+  ]
+}

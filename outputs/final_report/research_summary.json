@@ -1,0 +1,96 @@
+{
+  "generated_at": "2026-09-02T11:41:41Z",
+  "config_hash": "342280c7034d",
+  "training_signature": "0df97dd90d865a37",
+  "training_inputs": {
+    "config_hash": "342280c7034d",
+    "smoke_test": false,
+    "paper_mode": true,
+    "resolved_backbone": "microsoft/deberta-v3-base",
+    "backbone_fallback_used": false,
+    "purity_evidence": "human",
+    "purity_gate": {
+      "agreement_corruption": true,
+      "entity_substitution": true,
+      "function_word_deletion": true,
+      "lexical_complexification": true,
+      "negation_polarity": true,
+      "numerical_alteration": true,
+      "relation_reversal": false,
+      "syntactic_embedding": true,
+      "technical_term_substitution": true,
+      "word_order_corruption": true
+    },
+    "purity_weights": {
+      "agreement_corruption": 0.8036,
+      "entity_substitution": 0.7301,
+      "function_word_deletion": 0.6923,
+      "lexical_complexification": 0.7866,
+      "negation_polarity": 0.9017,
+      "numerical_alteration": 0.9716,
+      "relation_reversal": 0.0,
+      "syntactic_embedding": 0.6875,
+      "technical_term_substitution": 0.8026,
+      "word_order_corruption": 0.5365
+    },
+    "human_validation_file": "e34a118aedef1c73",
+    "split_hash": "90bf96d46e14d6b2",
+    "counterfactual_hash": "67f77b3f01565491",
+    "pairs_primary_hash": "3336177be5e2f973",
+    "pairs_auxiliary_hash": "51e42e036a71345f"
+  },
+  "backbone": "microsoft/deberta-v3-base",
+  "smoke_test": false,
+  "paper_mode": true,
+  "human_validation_available": true,
+  "n_seeds": 3,
+  "n_folds": 5,
+  "best_in_domain_alignment": [
+    "V3 TriGuard (full)",
+    0.13302983572037622
+  ],
+  "best_cross_dataset_alignment": [
+    "V2 + Directional CF",
+    0.46209885226476266
+  ],
+  "best_cda_unseen": [
+    "V3 TriGuard (full)",
+    0.6677496000191034
+  ],
+  "lowest_leakage": [
+    "V1 Multi-head (human only)",
+    0.002089454848914865
+  ],
+  "best_selectivity": [
+    "V2 + Directional CF",
+    0.5068067306009958
+  ],
+  "effect_of_directional_loss_on_cda": 0.270511856150154,
+  "effect_of_invariance_on_leakage": -0.004569294139706201,
+  "n_significant_after_fdr": 39,
+  "n_comparisons": 69,
+  "gpu_hours": 1.16,
+  "rq_status": {
+    "RQ1": "INCONCLUSIVE (no significant degradation, but the CI is too wide to establish non-inferiority: worst-axis lower bound -0.1844 on meaning does not clear -0.01. Absence of a significant drop is NOT evidence of non-inferiority)",
+    "RQ2": "SUPPORTED",
+    "RQ3": "SUPPORTED"
+  },
+  "baselines_available": [
+    "length_ratio",
+    "token_f1_source",
+    "fkgl",
+    "delta_fkgl",
+    "sari",
+    "sle",
+    "sle_delta",
+    "bertscore_src",
+    "bertscore_ref"
+  ],
+  "baselines_unavailable": {
+    "lens": "failed",
+    "lens_salsa": "failed",
+    "referee": "requires_manual_checkpoint",
+    "siera": "no_public_checkpoint",
+    "llm_judge": "not_run"
+  }
+}

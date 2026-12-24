@@ -1,0 +1,14 @@
+\begin{table}
+\caption{Perturbation-family ablation: removing the counterfactuals of one axis at a time from the TriGuard objective (seed 42 only).}
+\label{tab:table5b_family_ablation}
+\begin{tabular}{lllllrrrrrr}
+\toprule
+Variant & Human & Multi-head & Direct. CF & Invariance & In-domain r (mean axes) & External r (mean axes) & CDA unseen (macro) & Leakage unseen (macro) & Selectivity (macro) & single\_seed \\
+\midrule
+V3 TriGuard (full) & Y & Y & Y & Y & 0.133 & 0.391 & 0.668 & 0.007 & 0.462 & False \\
+TriGuard − Meaning preservation CF & Y & Y & Y & Y & 0.112 & 0.338 & 0.660 & 0.005 & 0.496 & True \\
+TriGuard − Simplicity CF & Y & Y & Y & Y & 0.144 & 0.498 & 0.680 & 0.012 & 0.529 & True \\
+TriGuard − Fluency CF & Y & Y & Y & Y & 0.105 & 0.404 & 0.718 & 0.007 & 0.442 & True \\
+\bottomrule
+\end{tabular}
+\end{table}

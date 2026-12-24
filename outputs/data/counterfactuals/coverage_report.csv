@@ -1,0 +1,11 @@
+target_axis,perturbation_family,family_role,n_pairs,coverage,mean_len_ratio
+fluency,agreement_corruption,train,291,80.8,1.0
+fluency,function_word_deletion,train,360,100.0,0.951
+fluency,word_order_corruption,unseen_test,360,100.0,1.0
+meaning,entity_substitution,train,299,83.1,0.984
+meaning,negation_polarity,train,324,90.0,1.022
+meaning,numerical_alteration,unseen_test,201,55.8,1.0
+meaning,relation_reversal,unseen_test,222,61.7,1.0
+simplicity,lexical_complexification,train,135,37.5,1.0
+simplicity,syntactic_embedding,train,232,64.4,1.154
+simplicity,technical_term_substitution,unseen_test,99,27.5,1.005

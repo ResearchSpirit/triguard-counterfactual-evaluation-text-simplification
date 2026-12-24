@@ -1,0 +1,16 @@
+{
+  "cf_build_hash": "67f77b3f0156",
+  "n_validation_pairs": 180,
+  "n_annotators": 3,
+  "axes": [
+    "meaning",
+    "simplicity",
+    "fluency"
+  ],
+  "sampling_seed": 42,
+  "smoke_test": false,
+  "annotation_spec_hash": "fb68bbb70d64",
+  "annotation_tag": "67f77b3f0156_fb68bbb70d64",
+  "sheet_path": "axis_purity_annotation_sheet_67f77b3f0156_fb68bbb70d64.csv",
+  "filled_path": "axis_purity_annotations_67f77b3f0156_fb68bbb70d64.csv"
+}

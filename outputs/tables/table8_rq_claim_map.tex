@@ -1,0 +1,13 @@
+\begin{table}
+\caption{Mapping from research question to evidence, statistical test and verdict.}
+\label{tab:table8_rq_claim_map}
+\begin{tabular}{llllll}
+\toprule
+RQ & Claim & Evidence & Table/Figure & Statistical test & Status \\
+\midrule
+RQ1 & TriGuard preserves human alignment on real system outputs (non-inferiority vs the human-only multi-head model) & in-domain mean r: TriGuard 0.133 vs multi-head 0.112 (drop -0.0215); cross-dataset 0.391 vs 0.078; per-axis CI lower bounds meaning=-0.1844, simplicity=-0.1017, fluency=-0.0661 & Table 2, Table 3, Figure 3, Figure 4 & non-inferiority at margin 0.01: cluster bootstrap over source sentences, CI lower bound vs -margin (+ BH-FDR for the cost test) & INCONCLUSIVE (no significant degradation, but the CI is too wide to establish non-inferiority: worst-axis lower bound -0.1844 on meaning does not clear -0.01. Absence of a significant drop is NOT evidence of non-inferiority) \\
+RQ2 & Directional counterfactual constraints improve sensitivity to UNSEEN failure families & macro CDA on unseen families: TriGuard 0.668 vs multi-head 0.380 (diff +0.304, p\_adj=0.0000) & Table 4, Figure 5 & paired CLUSTER bootstrap over the source sentences the counterfactuals derive from (one source spawns many perturbations) + BH-FDR + pre-registered minimum effect size & SUPPORTED \\
+RQ3 & Human-validated cross-axis invariance reduces score leakage & macro leakage: TriGuard 0.0066 vs directional-only 0.0111 (+41.0\% relative) (diff -0.0052, p\_adj=0.0000) & Table 4, Table 5, Figure 6 & paired CLUSTER bootstrap over the source sentences the counterfactuals derive from (one source spawns many perturbations) + BH-FDR + pre-registered minimum effect size & SUPPORTED \\
+\bottomrule
+\end{tabular}
+\end{table}

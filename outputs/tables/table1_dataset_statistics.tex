@@ -1,0 +1,14 @@
+\begin{table}
+\caption{Corpora used in this study. The auxiliary corpus carries a single overall rating and is never mapped onto the three quality axes.}
+\label{tab:table1_dataset_statistics}
+\begin{tabular}{llrrrllll}
+\toprule
+Corpus & Role & Items & Sources & Systems & Annotators/item & Axes & Scale & Reference \\
+\midrule
+SimpDA-2022 (primary) & train + in-domain test (grouped 5-fold CV) & 360 & 60 & 6 & 3 & meaning, simplicity, fluency & DA 0-100 & Maddela et al., ACL 2023 \\
+Simplicity-DA (external) & zero-shot cross-dataset benchmark & 600 & 302 & 6 & 15 & meaning, simplicity, fluency & DA 0-100 & Alva-Manchego et al., CL 2021 \\
+SimpEval-past (auxiliary) & auxiliary overall-quality head only & 432 & 18 & 24 & 5 & overall only & DA 0-100 & Maddela et al., ACL 2023 \\
+Counterfactuals (generated) & directional + invariance supervision / test & 2523 & 60 & 6 & - & 6 train + 4 unseen families & - & this work \\
+\bottomrule
+\end{tabular}
+\end{table}

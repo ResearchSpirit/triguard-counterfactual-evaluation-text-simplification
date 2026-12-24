@@ -1,0 +1,18 @@
+{
+  "backbone": "microsoft/deberta-v3-base",
+  "backbone_fallback_used": false,
+  "hidden_size": 768,
+  "n_layers": 12,
+  "max_length": 192,
+  "head_hidden": 256,
+  "reference_free": true,
+  "output_range": "[0,1] via sigmoid",
+  "auxiliary_head": true,
+  "parameters": {
+    "total": 184620036,
+    "trainable": 184620036,
+    "encoder": 183831552,
+    "heads": 788484,
+    "fp32_size_mb": 704.3
+  }
+}

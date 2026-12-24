@@ -1,0 +1,55 @@
+metric,output,corruption_axis,mean_abs_response,sd_across_seeds,n_seeds
+Token-F1 vs source,single,meaning,0.09087984968869416,,
+Token-F1 vs source,single,simplicity,0.09934082898952043,,
+Token-F1 vs source,single,fluency,0.000571817871428843,,
+FKGL (negated),single,meaning,0.005427161330066773,,
+FKGL (negated),single,simplicity,0.21846947349672918,,
+FKGL (negated),single,fluency,0.0,,
+Delta-FKGL,single,meaning,0.0044502741290909555,,
+Delta-FKGL,single,simplicity,0.1791450422732604,,
+Delta-FKGL,single,fluency,0.0,,
+BERTScore-F1 (vs source),single,meaning,0.45961504527458796,,
+BERTScore-F1 (vs source),single,simplicity,0.2567928139678175,,
+BERTScore-F1 (vs source),single,fluency,0.8718889770045801,,
+SLE,single,meaning,0.08199077423677183,,
+SLE,single,simplicity,0.621047048017085,,
+SLE,single,fluency,0.1460323388686233,,
+Delta-SLE,single,meaning,0.09767935441850276,,
+Delta-SLE,single,simplicity,0.7398817156994102,,
+Delta-SLE,single,fluency,0.1739749955735114,,
+V0 Base (single head) [meaning head],multi,meaning,0.0017976753349093772,0.0012991985786908586,3.0
+V0 Base (single head) [meaning head],multi,simplicity,0.0010768492213804714,0.0006535837274560477,3.0
+V0 Base (single head) [meaning head],multi,fluency,0.004063585069444444,0.003609040463416121,3.0
+V0 Base (single head) [simplicity head],multi,meaning,0.0017976753349093772,0.0012991985786908586,3.0
+V0 Base (single head) [simplicity head],multi,simplicity,0.0010768492213804714,0.0006535837274560477,3.0
+V0 Base (single head) [simplicity head],multi,fluency,0.004063585069444444,0.003609040463416121,3.0
+V0 Base (single head) [fluency head],multi,meaning,0.0017976753349093772,0.0012991985786908586,3.0
+V0 Base (single head) [fluency head],multi,simplicity,0.0010768492213804714,0.0006535837274560477,3.0
+V0 Base (single head) [fluency head],multi,fluency,0.004063585069444444,0.003609040463416121,3.0
+V1 Multi-head (human only) [meaning head],multi,meaning,0.0009015311022458628,0.00037992163815086475,3.0
+V1 Multi-head (human only) [meaning head],multi,simplicity,0.0007069391835016835,0.0001606038900518332,3.0
+V1 Multi-head (human only) [meaning head],multi,fluency,0.0015077944155092594,0.0005954987953284227,3.0
+V1 Multi-head (human only) [simplicity head],multi,meaning,0.00416424257535461,0.0016786575105343974,3.0
+V1 Multi-head (human only) [simplicity head],multi,simplicity,0.004466047190656565,0.0016441621577823445,3.0
+V1 Multi-head (human only) [simplicity head],multi,fluency,0.004403347439236111,0.0021223429417796835,3.0
+V1 Multi-head (human only) [fluency head],multi,meaning,0.001027737761032309,0.000404104806676166,3.0
+V1 Multi-head (human only) [fluency head],multi,simplicity,0.0007266677188552188,0.00025410463308281567,3.0
+V1 Multi-head (human only) [fluency head],multi,fluency,0.0019725658275462966,0.0014259160085271752,3.0
+V2 + Directional CF [meaning head],multi,meaning,0.0048058572202521665,0.0032759889704666537,3.0
+V2 + Directional CF [meaning head],multi,simplicity,0.0030546348905723907,0.002740706197755931,3.0
+V2 + Directional CF [meaning head],multi,fluency,0.015373173466435186,0.011549788117598743,3.0
+V2 + Directional CF [simplicity head],multi,meaning,0.01108348416568164,0.0054534396729773215,3.0
+V2 + Directional CF [simplicity head],multi,simplicity,0.007200915404040403,0.006119824181775967,3.0
+V2 + Directional CF [simplicity head],multi,fluency,0.028931116174768515,0.019018218917340013,3.0
+V2 + Directional CF [fluency head],multi,meaning,0.005331846557328605,0.0030743492435841486,3.0
+V2 + Directional CF [fluency head],multi,simplicity,0.0031072443181818185,0.0032780105819966367,3.0
+V2 + Directional CF [fluency head],multi,fluency,0.01821831597222222,0.013098228239871003,3.0
+V3 TriGuard (full) [meaning head],multi,meaning,0.0022501723798266354,0.0006569140635908006,3.0
+V3 TriGuard (full) [meaning head],multi,simplicity,0.001359624894781145,0.00038173356468151274,3.0
+V3 TriGuard (full) [meaning head],multi,fluency,0.0062160915798611105,0.0014986656321248862,3.0
+V3 TriGuard (full) [simplicity head],multi,meaning,0.008345222924054372,0.0026821411437142817,3.0
+V3 TriGuard (full) [simplicity head],multi,simplicity,0.003474688289141414,0.00022149344903361665,3.0
+V3 TriGuard (full) [simplicity head],multi,fluency,0.020267514829282407,0.007465779805532523,3.0
+V3 TriGuard (full) [fluency head],multi,meaning,0.002292497783687943,0.0005765374566322661,3.0
+V3 TriGuard (full) [fluency head],multi,simplicity,0.000984782723063973,0.00011358194871511918,3.0
+V3 TriGuard (full) [fluency head],multi,fluency,0.006758626302083333,0.002069855290080868,3.0

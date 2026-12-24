@@ -1,0 +1,7 @@
+metric,meaning,simplicity,fluency
+Token-F1 vs source,0.4492,0.6162,0.0028
+FKGL (negated),0.026,0.8687,0.0
+Delta-FKGL,0.026,0.8687,0.0
+BERTScore-F1 (vs source),0.9929,0.9596,1.0
+SLE,0.4184,0.9798,0.6028
+Delta-SLE,0.4184,0.9798,0.6028

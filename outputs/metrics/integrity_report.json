@@ -1,0 +1,136 @@
+{
+  "simpda2022": {
+    "corpus": "SimpDA-2022",
+    "n_rows": 1080,
+    "n_unique_sources": 62,
+    "n_unique_candidates": 360,
+    "n_systems": 6,
+    "systems": [
+      "GPT-3-few-shot",
+      "GPT-3-zero-shot",
+      "Human 1 Writing",
+      "Human 2 Writing",
+      "Muss",
+      "T5-3B"
+    ],
+    "n_unique_source_candidate_pairs": 360,
+    "n_duplicate_source_candidate_rows": 720,
+    "missing_values": {},
+    "rating_ranges": {
+      "Answer.adequacy": [
+        0.0,
+        100.0,
+        87.55,
+        17.731999840692712
+      ],
+      "Answer.simplicity": [
+        0.0,
+        100.0,
+        75.98981481481482,
+        20.808159623487985
+      ],
+      "Answer.fluency": [
+        0.0,
+        100.0,
+        91.67222222222222,
+        14.991130113576405
+      ]
+    },
+    "n_annotator_ids": 11,
+    "ratings_per_item": {
+      "min": 3,
+      "max": 3,
+      "mode": 3
+    },
+    "n_candidate_equals_source": 12,
+    "n_empty_candidates": 0
+  },
+  "simplicity_da": {
+    "corpus": "Simplicity-DA",
+    "n_rows": 600,
+    "n_unique_sources": 302,
+    "n_unique_candidates": 596,
+    "n_systems": 6,
+    "systems": [
+      "ACCESS",
+      "DMASS-DCSS",
+      "Dress-Ls",
+      "Hybrid",
+      "PBMT-R",
+      "SBMT-SARI"
+    ],
+    "n_unique_source_candidate_pairs": 596,
+    "n_duplicate_source_candidate_rows": 4,
+    "missing_values": {},
+    "rating_ranges": {
+      "meaning": [
+        1.266666667,
+        98.66666667,
+        61.74733333323832,
+        23.769588887729427
+      ],
+      "simplicity": [
+        2.133333333,
+        94.93333333,
+        50.97111111092,
+        21.642326696341794
+      ],
+      "fluency": [
+        5.466666667,
+        99.86666667,
+        73.04766666661166,
+        20.04626040491223
+      ]
+    },
+    "n_candidate_equals_source": 2,
+    "n_empty_candidates": 0
+  },
+  "simpeval_past": {
+    "corpus": "SimpEval-past",
+    "n_rows": 2400,
+    "n_unique_sources": 100,
+    "n_unique_candidates": 2138,
+    "n_systems": 24,
+    "systems": [
+      "ControlT5",
+      "Dress-Ls.lower",
+      "Hybrid.lower",
+      "PBMT-R.lower",
+      "RM+EX+LS+RO",
+      "SBMT-SARI.lower",
+      "SEMoses_all",
+      "T5-3B",
+      "T5-base",
+      "T5-large",
+      "UNMT",
+      "UNTS",
+      "access",
+      "asset.test.simp",
+      "con_simplification",
+      "copy",
+      "editnts_w_split",
+      "lstm_w_split",
+      "muss_untokenized",
+      "new_asset.test.simp.second",
+      "new_simple_wiki",
+      "new_turk_corpus_random",
+      "scramble_words",
+      "transformer_w_split"
+    ],
+    "n_unique_source_candidate_pairs": 2139,
+    "n_duplicate_source_candidate_rows": 261,
+    "missing_values": {
+      "processed_generation": 1
+    },
+    "rating_ranges": {
+      "overall_mean": [
+        4.0,
+        99.0,
+        73.08408333333333,
+        16.402310149304782
+      ]
+    },
+    "n_candidate_equals_source": 242,
+    "n_empty_candidates": 0
+  }
+}

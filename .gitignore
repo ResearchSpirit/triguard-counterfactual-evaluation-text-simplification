@@ -1,0 +1,54 @@
+# ---- Kept locally, never pushed -------------------------------------------
+# Old drafts, guidelines, prompts, Turnitin reports, pilot/raw annotation working
+# copies, the accepted review version and the vendored LENS environment.
+archive/
+outputs-baselines-env/
+
+# Reviewer comments, EDAS pages and the revision form (confidential review material).
+comments/
+
+# Camera-ready LaTeX source and PDF. Remove this line if the paper source should be public.
+submit/
+camera-ready/
+/*.pdf
+
+# Kept from the previous .gitignore (these folders now live under archive/).
+prompts/
+turnitin/
+/paper/
+new-paper/
+references/
+guidelines/
+notebooks/
+validation-30-3/
+validation-180-18/
+docs/
+
+# Vendored Python environment created by the notebook when it tries to install LENS.
+outputs/baselines/env/
+
+# ---- Python / Jupyter -------------------------------------------------------
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# ---- LaTeX build files ------------------------------------------------------
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+*.toc
+
+# ---- OS / editor ------------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

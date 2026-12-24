@@ -1,0 +1,138 @@
+{
+  "figures": [
+    {
+      "figure": "eda_dataset_sizes",
+      "png": "/content/drive/MyDrive/TriGuard/figures/eda_dataset_sizes.png",
+      "pdf": "/content/drive/MyDrive/TriGuard/figures/eda_dataset_sizes.pdf",
+      "caption": "Sizes of the three human-rated corpora."
+    },
+    {
+      "figure": "eda_axis_distributions",
+      "png": "/content/drive/MyDrive/TriGuard/figures/eda_axis_distributions.png",
+      "pdf": "/content/drive/MyDrive/TriGuard/figures/eda_axis_distributions.pdf",
+      "caption": "Human rating distributions per axis in both multi-axis corpora."
+    },
+    {
+      "figure": "fig2_human_axis_correlation",
+      "png": "/content/drive/MyDrive/TriGuard/figures/fig2_human_axis_correlation.png",
+      "pdf": "/content/drive/MyDrive/TriGuard/figures/fig2_human_axis_correlation.pdf",
+      "caption": "Figure 2. Pairwise Pearson correlation between human quality axes."
+    },
+    {
+      "figure": "eda_systems_and_lengths",
+      "png": "/content/drive/MyDrive/TriGuard/figures/eda_systems_and_lengths.png",
+      "pdf": "/content/drive/MyDrive/TriGuard/figures/eda_systems_and_lengths.pdf",
+      "caption": "System coverage and source/candidate length distributions."
+    },
+    {
+      "figure": "fig7_axis_purity",
+      "png": "/content/drive/MyDrive/TriGuard/figures/fig7_axis_purity.png",
+      "pdf": "/content/drive/MyDrive/TriGuard/figures/fig7_axis_purity.pdf",
+      "caption": "Figure 7. Targeted effect vs cross-axis leakage for each perturbation family."
+    },
+    {
+      "figure": "fig8_training_curves",
+      "png": "/content/drive/MyDrive/TriGuard/figures/fig8_training_curves.png",
+      "pdf": "/content/drive/MyDrive/TriGuard/figures/fig8_training_curves.pdf",
+      "caption": "Figure 8. Per-component training dynamics for each variant."
+    },
+    {
+      "figure": "fig3_human_alignment",
+      "png": "/content/drive/MyDrive/TriGuard/figures/fig3_human_alignment.png",
+      "pdf": "/content/drive/MyDrive/TriGuard/figures/fig3_human_alignment.pdf",
+      "caption": "Figure 3. Correlation with human ratings per axis for every evaluated metric."
+    },
+    {
+      "figure": "fig_system_ranking",
+      "png": "/content/drive/MyDrive/TriGuard/figures/fig_system_ranking.png",
+      "pdf": "/content/drive/MyDrive/TriGuard/figures/fig_system_ranking.pdf",
+      "caption": "System-level agreement between TriGuard and human ratings on both corpora."
+    },
+    {
+      "figure": "fig5_cda_by_axis",
+      "png": "/content/drive/MyDrive/TriGuard/figures/fig5_cda_by_axis.png",
+      "pdf": "/content/drive/MyDrive/TriGuard/figures/fig5_cda_by_axis.pdf",
+      "caption": "Figure 5. Counterfactual direction accuracy per axis, on unseen and seen families."
+    },
+    {
+      "figure": "fig6_cross_axis_leakage",
+      "png": "/content/drive/MyDrive/TriGuard/figures/fig6_cross_axis_leakage.png",
+      "pdf": "/content/drive/MyDrive/TriGuard/figures/fig6_cross_axis_leakage.pdf",
+      "caption": "Figure 6. Cross-axis leakage per targeted axis and model variant."
+    },
+    {
+      "figure": "fig_response_profile",
+      "png": "/content/drive/MyDrive/TriGuard/figures/fig_response_profile.png",
+      "pdf": "/content/drive/MyDrive/TriGuard/figures/fig_response_profile.pdf",
+      "caption": "Response of each metric to each corruption type, row-normalised."
+    },
+    {
+      "figure": "fig1_pipeline",
+      "png": "/content/drive/MyDrive/TriGuard/figures/fig1_pipeline.png",
+      "pdf": "/content/drive/MyDrive/TriGuard/figures/fig1_pipeline.pdf",
+      "caption": "Figure 1. The TriGuard pipeline and training objective."
+    },
+    {
+      "figure": "fig4_alignment_robustness_tradeoff",
+      "png": "/content/drive/MyDrive/TriGuard/figures/fig4_alignment_robustness_tradeoff.png",
+      "pdf": "/content/drive/MyDrive/TriGuard/figures/fig4_alignment_robustness_tradeoff.pdf",
+      "caption": "Figure 4. Joint view of human alignment, unseen-family robustness and leakage."
+    }
+  ],
+  "tables": [
+    {
+      "table": "table2_human_alignment",
+      "csv": "/content/drive/MyDrive/TriGuard/tables/table2_human_alignment.csv",
+      "tex": "/content/drive/MyDrive/TriGuard/tables/table2_human_alignment.tex",
+      "caption": "Human alignment on held-out SimpEval/SimpDA-2022 system outputs. Single-output baselines are correlated against each axis; they do not predict axes separately. Model rows are mean over seeds (per-axis SD in the accompanying CSV). Confidence intervals are cluster bootstraps resampling the N_sources source sentences, not the N_items rows: several system outputs share each source and are not independent observations."
+    },
+    {
+      "table": "table3_cross_dataset",
+      "csv": "/content/drive/MyDrive/TriGuard/tables/table3_cross_dataset.csv",
+      "tex": "/content/drive/MyDrive/TriGuard/tables/table3_cross_dataset.tex",
+      "caption": "Zero-shot cross-dataset generalisation to Simplicity-DA (Alva-Manchego et al., 2021). No fine-tuning; models trained only on SimpDA-2022. Model rows are one cross-validation ensemble per seed (the five fold models of a seed share most of their training data and are not independent replicates), reported as mean over seeds. Intervals are cluster bootstraps over the N_sources source sentences."
+    },
+    {
+      "table": "table5_ablation",
+      "csv": "/content/drive/MyDrive/TriGuard/tables/table5_ablation.csv",
+      "tex": "/content/drive/MyDrive/TriGuard/tables/table5_ablation.tex",
+      "caption": "Nested ablation. Each row adds exactly one component; everything else (encoder, split, optimiser, budget, auxiliary corpus) is held fixed."
+    },
+    {
+      "table": "table5b_family_ablation",
+      "csv": "/content/drive/MyDrive/TriGuard/tables/table5b_family_ablation.csv",
+      "tex": "/content/drive/MyDrive/TriGuard/tables/table5b_family_ablation.tex",
+      "caption": "Perturbation-family ablation: removing the counterfactuals of one axis at a time from the TriGuard objective (seed 42 only)."
+    },
+    {
+      "table": "table7_efficiency",
+      "csv": "/content/drive/MyDrive/TriGuard/tables/table7_efficiency.csv",
+      "tex": "/content/drive/MyDrive/TriGuard/tables/table7_efficiency.tex",
+      "caption": "Efficiency profile on Tesla T4. Training time is per (seed, fold) run; latency excludes warm-up and is GPU-synchronised."
+    },
+    {
+      "table": "table1_dataset_statistics",
+      "csv": "/content/drive/MyDrive/TriGuard/tables/table1_dataset_statistics.csv",
+      "tex": "/content/drive/MyDrive/TriGuard/tables/table1_dataset_statistics.tex",
+      "caption": "Corpora used in this study. The auxiliary corpus carries a single overall rating and is never mapped onto the three quality axes."
+    },
+    {
+      "table": "table4_counterfactual_robustness",
+      "csv": "/content/drive/MyDrive/TriGuard/tables/table4_counterfactual_robustness.csv",
+      "tex": "/content/drive/MyDrive/TriGuard/tables/table4_counterfactual_robustness.tex",
+      "caption": "Counterfactual direction accuracy (CDA) on UNSEEN perturbation families and cross-axis leakage. Single-output baselines have no non-target axis, so leakage is reported as n/a rather than fabricated; their CDA is reported only for the axis they claim to measure."
+    },
+    {
+      "table": "table6_axis_purity",
+      "csv": "/content/drive/MyDrive/TriGuard/tables/table6_axis_purity.csv",
+      "tex": "/content/drive/MyDrive/TriGuard/tables/table6_axis_purity.tex",
+      "caption": "Human axis-purity validation per perturbation family. target_effect is SIGNED by the family's declared expected_direction, so a positive value means the annotators observed the intended degradation. ac2_target is Gwet's AC2 with ordinal weights on the declared -2..+2 scale, and is the statistic the gate requires to clear a pre-registered floor; alpha_target is Krippendorff's ordinal alpha, reported for comparison only. Alpha does not gate because it draws its chance term from the observed marginals and so degenerates under high agreement: on this design it scores uniform noise above the floor and unanimity as undefined."
+    },
+    {
+      "table": "table8_rq_claim_map",
+      "csv": "/content/drive/MyDrive/TriGuard/tables/table8_rq_claim_map.csv",
+      "tex": "/content/drive/MyDrive/TriGuard/tables/table8_rq_claim_map.tex",
+      "caption": "Mapping from research question to evidence, statistical test and verdict."
+    }
+  ]
+}

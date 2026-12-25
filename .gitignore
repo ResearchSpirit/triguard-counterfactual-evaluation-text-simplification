@@ -1,54 +1,52 @@
-# ---- Kept locally, never pushed -------------------------------------------
-# Old drafts, guidelines, prompts, Turnitin reports, pilot/raw annotation working
-# copies, the accepted review version and the vendored LENS environment.
-archive/
-outputs-baselines-env/
+# Allowlist: everything in the repository root is ignored unless it is listed here,
+# so a new file or folder is never published by accident.
+/*
+!/.gitignore
+!/README.md
+!/REFERENCES.md
+!/final_notebook.ipynb
+!/analysis/
+!/outputs/
 
-# Reviewer comments, EDAS pages and the revision form (confidential review material).
-comments/
+# Vendored Python environment that the notebook creates when it tries to install LENS.
+/outputs/baselines/env/
 
-# Camera-ready LaTeX source and PDF. Remove this line if the paper source should be public.
-submit/
-camera-ready/
-/*.pdf
+# Model weights are not distributed.
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
 
-# Kept from the previous .gitignore (these folders now live under archive/).
-prompts/
-turnitin/
-/paper/
-new-paper/
-references/
-guidelines/
-notebooks/
-validation-30-3/
-validation-180-18/
-docs/
+# Documents, slides, video and archives do not belong in the published folders.
+*.doc
+*.docx
+*.ppt
+*.pptx
+*.mp4
+*.zip
+*.bundle
 
-# Vendored Python environment created by the notebook when it tries to install LENS.
-outputs/baselines/env/
+# Secrets
+.env
+.env.*
+*.pem
+*.key
 
-# ---- Python / Jupyter -------------------------------------------------------
+# Python / Jupyter
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
-.venv/
-venv/
-.env
 
-# ---- LaTeX build files ------------------------------------------------------
+# LaTeX build files
 *.aux
 *.bbl
 *.blg
 *.log
-*.out
 *.synctex.gz
-*.fdb_latexmk
-*.fls
-*.toc
 
-# ---- OS / editor ------------------------------------------------------------
+# OS / editor
+~$*
 .DS_Store
 Thumbs.db
 desktop.ini
-.vscode/
-.idea/
